@@ -1,0 +1,14 @@
+{
+  "training_records": 1000,
+  "validation_records": 1500,
+  "optimizer_steps": 125,
+  "completed_epochs": 1.0,
+  "estimated_record_presentations": 1000,
+  "best_checkpoint": "/content/drive/MyDrive/Colab Notebooks/GenAI_Model_Project/models/genai_full_cpt_B/checkpoint-125",
+  "best_step": 125,
+  "best_epoch": 1.0,
+  "best_validation_loss": 2.878847599029541,
+  "session_steps": 125,
+  "session_seconds": 5344.271945418,
+  "exported_model": "/content/drive/MyDrive/Colab Notebooks/GenAI_Model_Project/models/genai_full_cpt_B/best_model"
+}

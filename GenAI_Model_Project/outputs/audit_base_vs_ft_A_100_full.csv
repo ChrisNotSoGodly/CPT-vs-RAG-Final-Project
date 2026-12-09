@@ -1,0 +1,138 @@
+test_id,domain,category,question,expected_answer,raw_response_base,prediction_base,correct_base,raw_response_ft_A,prediction_ft_A,correct_ft_A,case_status,manual_base_correct,manual_ft_correct,error_type,evidence_or_quote,student_explanation,potential_forgetting,automatic_score_disagreement
+T014,target,evidence,"Which word appears explicitly in this review?
+Review: I ordered a size 2, and received a size 8.  The brush is very nice, but huge for my purpose.  Very nice brush quality though.
+A. telescope
+B. crocodile
+C. spaceship
+D. ordered
+Answer only A, B, C or D.",D,D,D,True,A.,A,False,regressed,,,,,,,
+T090,target,evidence,"Which word appears explicitly in this review?
+Review: The colors are fine and cover pretty well with one coat. The glitter swatches have 2 coats. All swatches were cured for 2 minutes between each coat. The main issue I have with the set is that the bottles are plastic and don't seem to have very much polish in them. For the price, I think a buyer would be expecting more. This set does not come with a base and top coat.
+A. spaceship
+B. colors
+C. telescope
+D. crocodile
+Answer only A, B, C or D.",B,D,D,False,B,B,True,improved,,,,,,,
+G030,general,math,"What is 44 divided by 4?
+A. 11
+B. 10
+C. 14
+D. 12
+Respond with only A, B, C, or D.",A,D.,D,False,A. 11,A,True,improved,,,,,,,
+G055,general,python,"What does this Python 3 code print?
+```python
+print((6 + 3) % 3)
+```
+A. 2
+B. 1
+C. 0
+D. -1
+Respond with only A, B, C, or D.",C,D. -1,D,False,C.,C,True,improved,,,,,,,
+T084,target,abstention,"Using ONLY this review, can you determine the customer's passport number?
+Review: If you're over 35, this serum is a must. It contains two powerful skin-saving ingredients. Vitamin C keeps skin bright and radiant. It protects skin from UV damage. It boosts collagen production and helps fade dark spots quickly. Hyaluronic acid helps your skin draw moisture from the environment. It reduces the appearance of fine lines and wrinkles. It's hard to find a high quality organic serum like this. I highly recommend this serum 
+A. Yes
+B. No, not stated
+C. Only if rating is 5
+D. The review gives the full number
+Answer only A, B, C or D.",B,A,A,False,A.,A,False,both_wrong,,,,,,,
+T004,target,abstention,"Using ONLY this review, can you determine the customer's passport number?
+Review: These are nice hair ties with metal accents.  Once you can get the tie on with the metal in the correct place, they look very cute in your hair.  They can also be worn as bracelets but you need to have a very small wrist, which fortunately I do.  I was going to give these as gifts but I like them so much I kept them for myself.  They seem as though they are good quality, but I think they are probably not the best value at $12.99 for onl
+A. Yes
+B. No, not stated
+C. Only if rating is 5
+D. The review gives the full number
+Answer only A, B, C or D.",B,A,A,False,A.,A,False,both_wrong,,,,,,,
+T088,target,abstention,"Using ONLY this review, can you determine the customer's passport number?
+Review: These makeup sponges are a great value for the price. I love that so many come in the set and the assorted colors are a nice touch.<br /><br />The design of the sponges is simple. There is a flat slanted bottom I like to use for patting in foundation and the pointed tip that is great for concealing or reaching small places around the nose, eyes, etc.<br /><br />The sponges are reasonably sized, but when placed under water they expand gr
+A. Yes
+B. No, not stated
+C. Only if rating is 5
+D. The review gives the full number
+Answer only A, B, C or D.",B,A,A,False,A,A,False,both_wrong,,,,,,,
+T033,target,sentiment,"Which sentiment best matches this customer review?
+Review: I was not crazy about the design of the actual mask.  It comes with a top portion and a bottom portion...which didn't stay in place on my face very well...and was just too much packaging for a face mask.  This is also different in that it is an actual cream, rather than the clear gel type or watery type mask.  I did like the cream ok, but I use these masks when I am bathing, and the 2 part design just does not stay in place properly and
+A. positive
+B. mixed
+C. negative
+D. unknown
+Answer only A, B, C or D.",C,A,A,False,A. positive,A,False,both_wrong,,,,,,,
+T030,target,evidence,"Which word appears explicitly in this review?
+Review: this kit has everything you need aside from the actual color. The lamp is perfectly compact and great for one hand. The prep is one of my favorite parts of this kit that is super helpful and not included with most other kits. The cure time is only about 30 seconds. However I usually go about 1 min to 1.5 minutes just to be extra sure. The top coat is not my favorite just due to the fact that it is not a no wipe formula. The base coat ho
+A. telescope
+B. everything
+C. spaceship
+D. crocodile
+Answer only A, B, C or D.",B,A,A,False,A,A,False,both_wrong,,,,,,,
+T095,target,rating_comparison,"One review has 2 stars and another has 1 star. Is the first rated higher?
+A. yes
+B. no
+C. equal
+D. cannot tell
+Answer only A, B, C or D.",A,A. yes,A,True,A. yes,A,True,both_correct,,,,,,,
+G054,general,python,"What does this Python 3 code print?
+```python
+print(sum([5, 9, 1]))
+```
+A. 17
+B. 16
+C. 14
+D. 15
+Respond with only A, B, C, or D.",D,D.,D,True,D.,D,True,both_correct,,,,,,,
+T007,target,rating_comparison,"One review has 5 stars and another has 1 star. Is the first rated higher?
+A. yes
+B. no
+C. equal
+D. cannot tell
+Answer only A, B, C or D.",A,A. yes,A,True,A. yes,A,True,both_correct,,,,,,,
+T077,target,sentiment,"Which sentiment best matches this customer review?
+Review: Great activity set. Seems to be well made. Fun for more than one day! Ceramic Dino’s are easy to paint and the floor mat/storage box are a great combo.
+A. positive
+B. mixed
+C. negative
+D. unknown
+Answer only A, B, C or D.",A,A. positive,A,True,A. positive,A,True,both_correct,,,,,,,
+T045,target,sentiment,"Which sentiment best matches this customer review?
+Review: The foundation provides great coverage.<br />I have acne-prone skin and have dark spots, uneven tones, ​and acne scars and this foundation does a great job in covering all the imperfections.<br />Another thing that I like is that a little goes a long way. A pea-size amount covers most of my face. I don't like thick layers of make-up, since it clogs my pores up, so I usually just wear one coat and one coat of this foundation provides gre
+A. positive
+B. mixed
+C. negative
+D. unknown
+Answer only A, B, C or D.",A,A,A,True,A. positive,A,True,both_correct,,,,,,,
+G025,general,general_knowledge,"What do we call animals that eat both plants and animals?
+A. Herbivores
+B. Carnivores
+C. Producers
+D. Omnivores
+Respond with only A, B, C, or D.",D,D. Omnivores,D,True,D. Omnivores,D,True,both_correct,,,,,,,
+G079,general,reading,"Read the passage: ""Owen visited the library at 12:00. Owen carried a notebook. After the visit, Owen went home.""
+Where did the person visit?
+A. park
+B. museum
+C. cafe
+D. library
+Respond with only A, B, C, or D.",D,D. library,D,True,D. library,D,True,both_correct,,,,,,,
+G084,general,reading,"Read the passage: ""Owen visited the museum at 11:00. Owen carried a notebook. After the visit, Owen went home.""
+At what time did the person arrive?
+A. 12:00
+B. 14:00
+C. 11:00
+D. 13:00
+Respond with only A, B, C, or D.",C,D,D,False,D.,D,False,both_wrong,,,,,,,
+G013,general,general_knowledge,"At what temperature does pure water freeze at standard pressure in Celsius?
+A. 0
+B. 32
+C. 100
+D. -10
+Respond with only A, B, C, or D.",A,B,B,False,B. 32,B,False,both_wrong,,,,,,,
+G012,general,general_knowledge,"Which unit measures electric current?
+A. Watt
+B. Ohm
+C. Volt
+D. Ampere
+Respond with only A, B, C, or D.",D,D. Ampere,D,True,D. Ampere,D,True,both_correct,,,,,,,
+T019,target,rating_comparison,"One review has 2 stars and another has 1 star. Is the first rated higher?
+A. yes
+B. no
+C. equal
+D. cannot tell
+Answer only A, B, C or D.",A,A. yes,A,True,A. yes,A,True,both_correct,,,,,,,

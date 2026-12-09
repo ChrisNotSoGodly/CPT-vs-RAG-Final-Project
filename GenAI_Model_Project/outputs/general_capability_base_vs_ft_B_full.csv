@@ -1,0 +1,5 @@
+category,n,base_accuracy,finetuned_accuracy,regressions,improvements,delta_pp
+general_knowledge,25,0.88,0.92,0,1,4.0000000000000036
+math,25,0.28,0.32,0,1,3.9999999999999982
+python,25,0.28,0.36,0,2,7.9999999999999964
+reading,25,0.92,0.92,0,0,0.0

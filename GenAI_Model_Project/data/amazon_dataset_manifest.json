@@ -1,0 +1,9 @@
+{
+  "source": "debolut/amazon-reviews-2023-all-beauty-sample",
+  "revision": "95dcc0e",
+  "reviews": 5000,
+  "products": 1801,
+  "metadata_rows": 1801,
+  "synthetic": false,
+  "notes": "Stable selection; product-disjoint evaluation split is performed by notebook."
+}

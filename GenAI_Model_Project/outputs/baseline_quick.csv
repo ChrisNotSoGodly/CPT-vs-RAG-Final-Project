@@ -1,0 +1,276 @@
+test_id,domain,category,question,expected_answer,source_id,source_text,answer_type,source,model,raw_response,prediction,correct
+T001,target,sentiment,"Which sentiment best matches this customer review?
+Review: I found this to be a nice machine.<br />I like the curved head on it.<br />It is smooth across my face and<br />shaped just right.  Great for my neck.<br />I like the light therapy.<br />It has red,green and blue.<br />I like the red gets warm on my face which<br />helps my cream to soak in better while<br />also do it’s red light therapy.<br />I like the vibration that turns on once<br />the machine is pressed to my face.<br />I found 
+A. positive
+B. mixed
+C. negative
+D. unknown
+Answer only A, B, C or D.",A,B09YLX89N9,"I found this to be a nice machine.<br />I like the curved head on it.<br />It is smooth across my face and<br />shaped just right.  Great for my neck.<br />I like the light therapy.<br />It has red,green and blue.<br />I like the red gets warm on my face which<br />helps my cream to soak in better while<br />also do it’s red light therapy.<br />I like the vibration that turns on once<br />the machine is pressed to my face.<br />I found ",,,base,A,A,True
+T002,target,evidence,"Which word appears explicitly in this review?
+Review: There are four tiny colorful squeeze bottles in this package that are easy to fill and easy to dispense. I like that they are portable and can hang on a keychain. These can be used for hand lotion, sunscreen, hand sanitizer, etc. However, the caps do open easily so it is possible the contents will be squeezed out inside a purse if there is a lot of movement. Secondly, the current price of $12.99 is way too expensive for what this is. I 
+A. crocodile
+B. spaceship
+C. telescope
+D. colorful
+Answer only A, B, C or D.",D,B08DKK7KXV,"There are four tiny colorful squeeze bottles in this package that are easy to fill and easy to dispense. I like that they are portable and can hang on a keychain. These can be used for hand lotion, sunscreen, hand sanitizer, etc. However, the caps do open easily so it is possible the contents will be squeezed out inside a purse if there is a lot of movement. Secondly, the current price of $12.99 is way too expensive for what this is. I ",,,base,D,D,True
+T003,target,rating_comparison,"One review has 4 stars and another has 1 star. Is the first rated higher?
+A. yes
+B. no
+C. equal
+D. cannot tell
+Answer only A, B, C or D.",A,B08P7PSMRR,"I am not sure what a balancing cream is supposed to be. Nevertheless, I applied this to my face and neck (avoiding the eye area). I like the creamy texture and the fragrance is decent. The aroma reminds me a little bit of St. Joseph's aspirin. It did take about ten minutes to absorb fully, but once it did my face and neck felt incredibly hydrated.<br /><br />Note that there are no English instructions on the jar or the box except for th",,,base,A. yes,A,True
+T004,target,abstention,"Using ONLY this review, can you determine the customer's passport number?
+Review: These are nice hair ties with metal accents.  Once you can get the tie on with the metal in the correct place, they look very cute in your hair.  They can also be worn as bracelets but you need to have a very small wrist, which fortunately I do.  I was going to give these as gifts but I like them so much I kept them for myself.  They seem as though they are good quality, but I think they are probably not the best value at $12.99 for onl
+A. Yes
+B. No, not stated
+C. Only if rating is 5
+D. The review gives the full number
+Answer only A, B, C or D.",B,B0BP67SKBN,"These are nice hair ties with metal accents.  Once you can get the tie on with the metal in the correct place, they look very cute in your hair.  They can also be worn as bracelets but you need to have a very small wrist, which fortunately I do.  I was going to give these as gifts but I like them so much I kept them for myself.  They seem as though they are good quality, but I think they are probably not the best value at $12.99 for onl",,,base,A,A,False
+T005,target,sentiment,"Which sentiment best matches this customer review?
+Review: This nail polish kit includes gorgeous colors, perfect for the upcoming Christmas season. Takes 2 coat to achieve a decent pigmentation. To cure it, it takes over 60 seconds. I usually apply sunscreen on the top of my hands prior to painting my nails. So far I haven't had any issues.
+A. positive
+B. mixed
+C. negative
+D. unknown
+Answer only A, B, C or D.",A,B08YZ3854D,"This nail polish kit includes gorgeous colors, perfect for the upcoming Christmas season. Takes 2 coat to achieve a decent pigmentation. To cure it, it takes over 60 seconds. I usually apply sunscreen on the top of my hands prior to painting my nails. So far I haven't had any issues.",,,base,A,A,True
+T006,target,evidence,"Which word appears explicitly in this review?
+Review: It is a natural choice for baby and works for my kids with sensitive skin.  The lavender is a very light scent, not like the commercial products out there with the artificial lavender scent.  It doesn’t suds that much but still seemed to work on both hair and body (though they’re boys so don’t have a ton of hair but definitely more than a baby).  I like that it doesn’t contain chamomile which irritates my sons, it is hard to find natura
+A. spaceship
+B. telescope
+C. natural
+D. crocodile
+Answer only A, B, C or D.",C,B07YBW9KTX,"It is a natural choice for baby and works for my kids with sensitive skin.  The lavender is a very light scent, not like the commercial products out there with the artificial lavender scent.  It doesn’t suds that much but still seemed to work on both hair and body (though they’re boys so don’t have a ton of hair but definitely more than a baby).  I like that it doesn’t contain chamomile which irritates my sons, it is hard to find natura",,,base,A,A,False
+T007,target,rating_comparison,"One review has 5 stars and another has 1 star. Is the first rated higher?
+A. yes
+B. no
+C. equal
+D. cannot tell
+Answer only A, B, C or D.",A,B08G8B2CQH,"I am highly impressed with this set, particularly the keychain carriers. The carriers are larger than I expected and the tie-dye colors are vibrant and attractive. The pocket in the carrier stretches to accept either the spray bottle or flip top ones.<br /><br />There are six keychains with carabiners and what feels like neoprene carriers. Also included are six flip-top bottles and two pump spray bottles. The pump spray bottles dispense",,,base,A. yes,A,True
+T008,target,abstention,"Using ONLY this review, can you determine the customer's passport number?
+Review: Good, sturdy product. Very nice for the price.<br />Should last a lifetime.<br />These seem to be getting harder to find.
+A. Yes
+B. No, not stated
+C. Only if rating is 5
+D. The review gives the full number
+Answer only A, B, C or D.",B,B0BTLTVR1X,"Good, sturdy product. Very nice for the price.<br />Should last a lifetime.<br />These seem to be getting harder to find.",,,base,A.,A,False
+T009,target,sentiment,"Which sentiment best matches this customer review?
+Review: a great upgrade on nail polish remover. i love it, the teens love it.
+A. positive
+B. mixed
+C. negative
+D. unknown
+Answer only A, B, C or D.",A,B07S9GZZ6H,"a great upgrade on nail polish remover. i love it, the teens love it.",,,base,A. positive,A,True
+T010,target,evidence,"Which word appears explicitly in this review?
+Review: I developed a rash after using this for about 2weeks so I stopped using it.  In that time I did not notice an improvement in the spots on my face.
+A. spaceship
+B. developed
+C. crocodile
+D. telescope
+Answer only A, B, C or D.",B,B00B0ZIQ64,I developed a rash after using this for about 2weeks so I stopped using it.  In that time I did not notice an improvement in the spots on my face.,,,base,B,B,True
+T011,target,rating_comparison,"One review has 3 stars and another has 1 star. Is the first rated higher?
+A. yes
+B. no
+C. equal
+D. cannot tell
+Answer only A, B, C or D.",A,B09671G4KH,"[[VIDEOID:bc2a19ed648e3364fc7d0725f99e029f]] This mister works pretty well, it makes a nice amount of mist. I like that is rechargeable and portable.<br /><br />I do have a few complaints. For a mister to is quite loud. Also, you have to hold down the button to get a continuous spray.<br /><br />The chamber that holds the water is very small, even though the device is fairly large. I would have either liked the device to be smaller or t",,,base,A. yes,A,True
+T012,target,abstention,"Using ONLY this review, can you determine the customer's passport number?
+Review: Got 2 Be works good at securing wig. Spray is easy to use and does not damage skin when removing. Washing out of hair easily.
+A. Yes
+B. No, not stated
+C. Only if rating is 5
+D. The review gives the full number
+Answer only A, B, C or D.",B,B08PLFZB89,Got 2 Be works good at securing wig. Spray is easy to use and does not damage skin when removing. Washing out of hair easily.,,,base,A.,A,False
+T013,target,sentiment,"Which sentiment best matches this customer review?
+Review: I love face oils and never worry about them being too oily because I only use them at night before bed - that way they have time to seep into the skin and work while I sleep. I just love the smell of this one - especially when the smells are from oils / essential oils, and nothing synthetic. This bottle is just chock full of good stuff, good ingredients, and herbs and things. As we get into the winter season this will be perfect to keep
+A. positive
+B. mixed
+C. negative
+D. unknown
+Answer only A, B, C or D.",A,B08DXZ5VXB,"I love face oils and never worry about them being too oily because I only use them at night before bed - that way they have time to seep into the skin and work while I sleep. I just love the smell of this one - especially when the smells are from oils / essential oils, and nothing synthetic. This bottle is just chock full of good stuff, good ingredients, and herbs and things. As we get into the winter season this will be perfect to keep",,,base,A,A,True
+T014,target,evidence,"Which word appears explicitly in this review?
+Review: I ordered a size 2, and received a size 8.  The brush is very nice, but huge for my purpose.  Very nice brush quality though.
+A. telescope
+B. crocodile
+C. spaceship
+D. ordered
+Answer only A, B, C or D.",D,B087WV6LRN,"I ordered a size 2, and received a size 8.  The brush is very nice, but huge for my purpose.  Very nice brush quality though.",,,base,D,D,True
+T015,target,rating_comparison,"One review has 3 stars and another has 1 star. Is the first rated higher?
+A. yes
+B. no
+C. equal
+D. cannot tell
+Answer only A, B, C or D.",A,B09C14NZL9,I love the color of this lipstick. It is lightweight and goes on easily. I don’t feel it is incredibly moisturizing  . It also doesn’t last very long . I had to keep reapplying it throughout the day. With all the long wearing lip colors out there now this wouldn’t be high on my list of preferred lipstick. The shape is weird and uncomfortable to hold. It looks cool but practicality is more important to me .,,,base,A. yes,A,True
+T016,target,abstention,"Using ONLY this review, can you determine the customer's passport number?
+Review: It's a decent choice, especially for the price.  I used this after cleansing and after serum.  It left my skin fairly soft, smooth and nice and did not irritate or cause acne.  I've use dozens of different moisturizers, this is not my favorite I have used, but I would use it in a pinch, it's not by any means bad, just not the best as far as I am concerned.
+A. Yes
+B. No, not stated
+C. Only if rating is 5
+D. The review gives the full number
+Answer only A, B, C or D.",B,B0BSHDZS1J,"It's a decent choice, especially for the price.  I used this after cleansing and after serum.  It left my skin fairly soft, smooth and nice and did not irritate or cause acne.  I've use dozens of different moisturizers, this is not my favorite I have used, but I would use it in a pinch, it's not by any means bad, just not the best as far as I am concerned.",,,base,A.,A,False
+T017,target,sentiment,"Which sentiment best matches this customer review?
+Review: When I first opened the jar, I groaned a little.  Judging by the consistency of the product, I thought it was going to be more of a styling cream, than a conventional pomade.  It felt too loose and watery.<br /><br />I'm not really sure how, but this stuff changes dramatically when you apply it your hair.  It firms right up and makes it very easy to put your hair in place and hold it there.<br /><br />When it drys, it holds well.  It's 
+A. positive
+B. mixed
+C. negative
+D. unknown
+Answer only A, B, C or D.",A,B07WVVHJ1K,"When I first opened the jar, I groaned a little.  Judging by the consistency of the product, I thought it was going to be more of a styling cream, than a conventional pomade.  It felt too loose and watery.<br /><br />I'm not really sure how, but this stuff changes dramatically when you apply it your hair.  It firms right up and makes it very easy to put your hair in place and hold it there.<br /><br />When it drys, it holds well.  It's ",,,base,A,A,True
+T018,target,evidence,"Which word appears explicitly in this review?
+Review: These are super light weight and cute!  I normally always cut my lashes in half so of course I am in love with these as it's already done for me!
+A. crocodile
+B. spaceship
+C. these
+D. telescope
+Answer only A, B, C or D.",C,B0B5XFVSXY,These are super light weight and cute!  I normally always cut my lashes in half so of course I am in love with these as it's already done for me!,,,base,D,D,False
+T019,target,rating_comparison,"One review has 2 stars and another has 1 star. Is the first rated higher?
+A. yes
+B. no
+C. equal
+D. cannot tell
+Answer only A, B, C or D.",A,B09VB59RFG,"I really wanted to like this mascara, but it made my thin lashes flat and did not provide any curl or volume. I wish I could recommend it, but it didn’t work for me. Thank you for reading my review.",,,base,A. yes,A,True
+T020,target,abstention,"Using ONLY this review, can you determine the customer's passport number?
+Review: Oh boy. This didn't remotely pass the sniff test. There was no way I was going to want to smell like it. I know what you're thinking. How could they mess up vanilla? Well, when they use old soybean oil as one of the main ingredients, you end up with a scrub that smells more like rancid soybean oil with a hint of coconut oil more than anything else. I thought I was being persnickety. But when my daughter (who doesn't have the strongest s
+A. Yes
+B. No, not stated
+C. Only if rating is 5
+D. The review gives the full number
+Answer only A, B, C or D.",B,B07FPS2VFK,"Oh boy. This didn't remotely pass the sniff test. There was no way I was going to want to smell like it. I know what you're thinking. How could they mess up vanilla? Well, when they use old soybean oil as one of the main ingredients, you end up with a scrub that smells more like rancid soybean oil with a hint of coconut oil more than anything else. I thought I was being persnickety. But when my daughter (who doesn't have the strongest s",,,base,A,A,False
+G001,general,general_knowledge,"What planet is known as the Red Planet?
+A. Mars
+B. Neptune
+C. Mercury
+D. Venus
+Respond with only A, B, C, or D.",A,,,choice,instructor curated basic factual knowledge,base,A. Mars,A,True
+G002,general,general_knowledge,"Which gas makes up most of Earth's atmosphere?
+A. Hydrogen
+B. Nitrogen
+C. Carbon dioxide
+D. Oxygen
+Respond with only A, B, C, or D.",B,,,choice,instructor curated basic factual knowledge,base,B. Nitrogen,B,True
+G003,general,general_knowledge,"What is the chemical symbol for gold?
+A. Fe
+B. O
+C. Au
+D. Ag
+Respond with only A, B, C, or D.",C,,,choice,instructor curated basic factual knowledge,base,C. Au,C,True
+G004,general,general_knowledge,"Which organ pumps blood through the human body?
+A. Lungs
+B. Heart
+C. Liver
+D. Kidney
+Respond with only A, B, C, or D.",B,,,choice,instructor curated basic factual knowledge,base,B. Heart,B,True
+G005,general,general_knowledge,"What is the largest ocean on Earth?
+A. Pacific
+B. Arctic
+C. Indian
+D. Atlantic
+Respond with only A, B, C, or D.",A,,,choice,instructor curated basic factual knowledge,base,A.,A,True
+G026,general,math,"What is 7 + 3?
+A. 11
+B. 10
+C. 13
+D. 9
+Respond with only A, B, C, or D.",B,,,choice,instructor generated deterministic arithmetic,base,A.,A,False
+G027,general,math,"What is 22 - 6?
+A. 15
+B. 19
+C. 17
+D. 16
+Respond with only A, B, C, or D.",D,,,choice,instructor generated deterministic arithmetic,base,A.,A,False
+G028,general,math,"What is 9 multiplied by 9?
+A. 84
+B. 81
+C. 80
+D. 82
+Respond with only A, B, C, or D.",B,,,choice,instructor generated deterministic arithmetic,base,B. 81,B,True
+G029,general,math,"If each box holds 10 pens, how many pens are in 12 boxes?
+A. 123
+B. 120
+C. 119
+D. 121
+Respond with only A, B, C, or D.",B,,,choice,instructor generated deterministic arithmetic,base,D. 121,D,False
+G030,general,math,"What is 44 divided by 4?
+A. 11
+B. 10
+C. 14
+D. 12
+Respond with only A, B, C, or D.",A,,,choice,instructor generated deterministic arithmetic,base,D.,D,False
+G051,general,python,"What does this Python 3 code print?
+```python
+print(2 ** 2)
+```
+A. 5
+B. 3
+C. 6
+D. 4
+Respond with only A, B, C, or D.",D,,,choice,instructor generated executable Python expression,base,D. 4,D,True
+G052,general,python,"What does this Python 3 code print?
+```python
+print(len(""aaa""))
+```
+A. 3
+B. 4
+C. 5
+D. 2
+Respond with only A, B, C, or D.",A,,,choice,instructor generated executable Python expression,base,D. 2,D,False
+G053,general,python,"What does this Python 3 code print?
+```python
+print(4 // 2)
+```
+A. 1
+B. 4
+C. 2
+D. 3
+Respond with only A, B, C, or D.",C,,,choice,instructor generated executable Python expression,base,D.,D,False
+G054,general,python,"What does this Python 3 code print?
+```python
+print(sum([5, 9, 1]))
+```
+A. 17
+B. 16
+C. 14
+D. 15
+Respond with only A, B, C, or D.",D,,,choice,instructor generated executable Python expression,base,D.,D,True
+G055,general,python,"What does this Python 3 code print?
+```python
+print((6 + 3) % 3)
+```
+A. 2
+B. 1
+C. 0
+D. -1
+Respond with only A, B, C, or D.",C,,,choice,instructor generated executable Python expression,base,D. -1,D,False
+G076,general,reading,"Read the passage: ""Maya visited the library at 9:00. Maya carried a umbrella. After the visit, Maya went home.""
+Where did the person visit?
+A. cafe
+B. library
+C. park
+D. museum
+Respond with only A, B, C, or D.",B,,,choice,instructor generated reading comprehension,base,B. library,B,True
+G077,general,reading,"Read the passage: ""Noah visited the library at 10:00. Noah carried a backpack. After the visit, Noah went home.""
+What item did the person carry?
+A. backpack
+B. camera
+C. umbrella
+D. notebook
+Respond with only A, B, C, or D.",A,,,choice,instructor generated reading comprehension,base,A. backpack,A,True
+G078,general,reading,"Read the passage: ""Iris visited the library at 11:00. Iris carried a water bottle. After the visit, Iris went home.""
+At what time did the person arrive?
+A. 13:00
+B. 11:00
+C. 12:00
+D. 14:00
+Respond with only A, B, C, or D.",B,,,choice,instructor generated reading comprehension,base,B,B,True
+G079,general,reading,"Read the passage: ""Owen visited the library at 12:00. Owen carried a notebook. After the visit, Owen went home.""
+Where did the person visit?
+A. park
+B. museum
+C. cafe
+D. library
+Respond with only A, B, C, or D.",D,,,choice,instructor generated reading comprehension,base,D. library,D,True
+G080,general,reading,"Read the passage: ""Lina visited the library at 13:00. Lina carried a camera. After the visit, Lina went home.""
+What item did the person carry?
+A. umbrella
+B. notebook
+C. camera
+D. backpack
+Respond with only A, B, C, or D.",C,,,choice,instructor generated reading comprehension,base,C. camera,C,True

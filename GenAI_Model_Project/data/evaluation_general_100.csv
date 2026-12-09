@@ -1,0 +1,701 @@
+test_id,domain,category,question,expected_answer,answer_type,source
+G001,general,general_knowledge,"What planet is known as the Red Planet?
+A. Mars
+B. Neptune
+C. Mercury
+D. Venus
+Respond with only A, B, C, or D.",A,choice,instructor curated basic factual knowledge
+G002,general,general_knowledge,"Which gas makes up most of Earth's atmosphere?
+A. Hydrogen
+B. Nitrogen
+C. Carbon dioxide
+D. Oxygen
+Respond with only A, B, C, or D.",B,choice,instructor curated basic factual knowledge
+G003,general,general_knowledge,"What is the chemical symbol for gold?
+A. Fe
+B. O
+C. Au
+D. Ag
+Respond with only A, B, C, or D.",C,choice,instructor curated basic factual knowledge
+G004,general,general_knowledge,"Which organ pumps blood through the human body?
+A. Lungs
+B. Heart
+C. Liver
+D. Kidney
+Respond with only A, B, C, or D.",B,choice,instructor curated basic factual knowledge
+G005,general,general_knowledge,"What is the largest ocean on Earth?
+A. Pacific
+B. Arctic
+C. Indian
+D. Atlantic
+Respond with only A, B, C, or D.",A,choice,instructor curated basic factual knowledge
+G006,general,general_knowledge,"Which layer of Earth is liquid and surrounds the inner core?
+A. Outer core
+B. Mantle
+C. Inner core
+D. Crust
+Respond with only A, B, C, or D.",A,choice,instructor curated basic factual knowledge
+G007,general,general_knowledge,"In which direction does the Sun generally rise?
+A. East
+B. North
+C. South
+D. West
+Respond with only A, B, C, or D.",A,choice,instructor curated basic factual knowledge
+G008,general,general_knowledge,"What do plants primarily absorb from the atmosphere during photosynthesis?
+A. Helium
+B. Carbon dioxide
+C. Nitrogen
+D. Oxygen
+Respond with only A, B, C, or D.",B,choice,instructor curated basic factual knowledge
+G009,general,general_knowledge,"What instrument measures atmospheric pressure?
+A. Thermometer
+B. Barometer
+C. Hygrometer
+D. Anemometer
+Respond with only A, B, C, or D.",B,choice,instructor curated basic factual knowledge
+G010,general,general_knowledge,"Which blood cells primarily carry oxygen?
+A. Red blood cells
+B. Neurons
+C. Platelets
+D. White blood cells
+Respond with only A, B, C, or D.",A,choice,instructor curated basic factual knowledge
+G011,general,general_knowledge,"Which force keeps planets in orbit around the Sun?
+A. Magnetism
+B. Gravity
+C. Buoyancy
+D. Friction
+Respond with only A, B, C, or D.",B,choice,instructor curated basic factual knowledge
+G012,general,general_knowledge,"Which unit measures electric current?
+A. Watt
+B. Ohm
+C. Volt
+D. Ampere
+Respond with only A, B, C, or D.",D,choice,instructor curated basic factual knowledge
+G013,general,general_knowledge,"At what temperature does pure water freeze at standard pressure in Celsius?
+A. 0
+B. 32
+C. 100
+D. -10
+Respond with only A, B, C, or D.",A,choice,instructor curated basic factual knowledge
+G014,general,general_knowledge,"What is the nearest star to Earth?
+A. Proxima Centauri
+B. Sirius
+C. The Sun
+D. Polaris
+Respond with only A, B, C, or D.",C,choice,instructor curated basic factual knowledge
+G015,general,general_knowledge,"Which part of a cell contains most of its DNA in typical animal cells?
+A. Cytoplasm
+B. Ribosome
+C. Cell membrane
+D. Nucleus
+Respond with only A, B, C, or D.",D,choice,instructor curated basic factual knowledge
+G016,general,general_knowledge,"What is H2O commonly called?
+A. Oxygen
+B. Hydrogen peroxide
+C. Salt
+D. Water
+Respond with only A, B, C, or D.",D,choice,instructor curated basic factual knowledge
+G017,general,general_knowledge,"Which type of rock forms from cooled magma?
+A. Igneous
+B. Metamorphic
+C. Sedimentary
+D. Fossil
+Respond with only A, B, C, or D.",A,choice,instructor curated basic factual knowledge
+G018,general,general_knowledge,"Which metal is attracted strongly to a magnet?
+A. Gold
+B. Copper
+C. Iron
+D. Aluminum
+Respond with only A, B, C, or D.",C,choice,instructor curated basic factual knowledge
+G019,general,general_knowledge,"What does a thermometer measure?
+A. Humidity
+B. Temperature
+C. Pressure
+D. Mass
+Respond with only A, B, C, or D.",B,choice,instructor curated basic factual knowledge
+G020,general,general_knowledge,"What is the basic unit of heredity?
+A. Enzyme
+B. Atom
+C. Molecule
+D. Gene
+Respond with only A, B, C, or D.",D,choice,instructor curated basic factual knowledge
+G021,general,general_knowledge,"Which planet is the largest in our solar system?
+A. Saturn
+B. Jupiter
+C. Mars
+D. Earth
+Respond with only A, B, C, or D.",B,choice,instructor curated basic factual knowledge
+G022,general,general_knowledge,"What process turns liquid water into water vapor?
+A. Freezing
+B. Evaporation
+C. Deposition
+D. Condensation
+Respond with only A, B, C, or D.",B,choice,instructor curated basic factual knowledge
+G023,general,general_knowledge,"Which part of the ear detects sound vibrations?
+A. Iris
+B. Cochlea
+C. Tongue
+D. Retina
+Respond with only A, B, C, or D.",B,choice,instructor curated basic factual knowledge
+G024,general,general_knowledge,"What is the SI unit of force?
+A. Newton
+B. Joule
+C. Pascal
+D. Watt
+Respond with only A, B, C, or D.",A,choice,instructor curated basic factual knowledge
+G025,general,general_knowledge,"What do we call animals that eat both plants and animals?
+A. Herbivores
+B. Carnivores
+C. Producers
+D. Omnivores
+Respond with only A, B, C, or D.",D,choice,instructor curated basic factual knowledge
+G026,general,math,"What is 7 + 3?
+A. 11
+B. 10
+C. 13
+D. 9
+Respond with only A, B, C, or D.",B,choice,instructor generated deterministic arithmetic
+G027,general,math,"What is 22 - 6?
+A. 15
+B. 19
+C. 17
+D. 16
+Respond with only A, B, C, or D.",D,choice,instructor generated deterministic arithmetic
+G028,general,math,"What is 9 multiplied by 9?
+A. 84
+B. 81
+C. 80
+D. 82
+Respond with only A, B, C, or D.",B,choice,instructor generated deterministic arithmetic
+G029,general,math,"If each box holds 10 pens, how many pens are in 12 boxes?
+A. 123
+B. 120
+C. 119
+D. 121
+Respond with only A, B, C, or D.",B,choice,instructor generated deterministic arithmetic
+G030,general,math,"What is 44 divided by 4?
+A. 11
+B. 10
+C. 14
+D. 12
+Respond with only A, B, C, or D.",A,choice,instructor generated deterministic arithmetic
+G031,general,math,"What is 12 + 7?
+A. 20
+B. 18
+C. 22
+D. 19
+Respond with only A, B, C, or D.",D,choice,instructor generated deterministic arithmetic
+G032,general,math,"What is 27 - 10?
+A. 16
+B. 18
+C. 17
+D. 20
+Respond with only A, B, C, or D.",C,choice,instructor generated deterministic arithmetic
+G033,general,math,"What is 14 multiplied by 13?
+A. 181
+B. 183
+C. 182
+D. 185
+Respond with only A, B, C, or D.",C,choice,instructor generated deterministic arithmetic
+G034,general,math,"If each box holds 15 pens, how many pens are in 5 boxes?
+A. 74
+B. 78
+C. 75
+D. 76
+Respond with only A, B, C, or D.",C,choice,instructor generated deterministic arithmetic
+G035,general,math,"What is 28 divided by 4?
+A. 6
+B. 8
+C. 7
+D. 10
+Respond with only A, B, C, or D.",C,choice,instructor generated deterministic arithmetic
+G036,general,math,"What is 8 + 11?
+A. 20
+B. 22
+C. 18
+D. 19
+Respond with only A, B, C, or D.",D,choice,instructor generated deterministic arithmetic
+G037,general,math,"What is 23 - 3?
+A. 23
+B. 21
+C. 19
+D. 20
+Respond with only A, B, C, or D.",D,choice,instructor generated deterministic arithmetic
+G038,general,math,"What is 10 multiplied by 6?
+A. 61
+B. 60
+C. 59
+D. 63
+Respond with only A, B, C, or D.",B,choice,instructor generated deterministic arithmetic
+G039,general,math,"If each box holds 11 pens, how many pens are in 9 boxes?
+A. 98
+B. 102
+C. 100
+D. 99
+Respond with only A, B, C, or D.",D,choice,instructor generated deterministic arithmetic
+G040,general,math,"What is 48 divided by 4?
+A. 12
+B. 13
+C. 11
+D. 15
+Respond with only A, B, C, or D.",A,choice,instructor generated deterministic arithmetic
+G041,general,math,"What is 13 + 4?
+A. 16
+B. 18
+C. 20
+D. 17
+Respond with only A, B, C, or D.",D,choice,instructor generated deterministic arithmetic
+G042,general,math,"What is 28 - 7?
+A. 22
+B. 24
+C. 21
+D. 20
+Respond with only A, B, C, or D.",C,choice,instructor generated deterministic arithmetic
+G043,general,math,"What is 15 multiplied by 10?
+A. 150
+B. 149
+C. 153
+D. 151
+Respond with only A, B, C, or D.",A,choice,instructor generated deterministic arithmetic
+G044,general,math,"If each box holds 7 pens, how many pens are in 13 boxes?
+A. 91
+B. 90
+C. 94
+D. 92
+Respond with only A, B, C, or D.",A,choice,instructor generated deterministic arithmetic
+G045,general,math,"What is 32 divided by 4?
+A. 8
+B. 7
+C. 11
+D. 9
+Respond with only A, B, C, or D.",A,choice,instructor generated deterministic arithmetic
+G046,general,math,"What is 9 + 8?
+A. 20
+B. 16
+C. 18
+D. 17
+Respond with only A, B, C, or D.",D,choice,instructor generated deterministic arithmetic
+G047,general,math,"What is 24 - 11?
+A. 14
+B. 13
+C. 12
+D. 16
+Respond with only A, B, C, or D.",B,choice,instructor generated deterministic arithmetic
+G048,general,math,"What is 11 multiplied by 3?
+A. 33
+B. 34
+C. 36
+D. 32
+Respond with only A, B, C, or D.",A,choice,instructor generated deterministic arithmetic
+G049,general,math,"If each box holds 12 pens, how many pens are in 6 boxes?
+A. 75
+B. 73
+C. 71
+D. 72
+Respond with only A, B, C, or D.",D,choice,instructor generated deterministic arithmetic
+G050,general,math,"What is 52 divided by 4?
+A. 12
+B. 13
+C. 14
+D. 16
+Respond with only A, B, C, or D.",B,choice,instructor generated deterministic arithmetic
+G051,general,python,"What does this Python 3 code print?
+```python
+print(2 ** 2)
+```
+A. 5
+B. 3
+C. 6
+D. 4
+Respond with only A, B, C, or D.",D,choice,instructor generated executable Python expression
+G052,general,python,"What does this Python 3 code print?
+```python
+print(len(""aaa""))
+```
+A. 3
+B. 4
+C. 5
+D. 2
+Respond with only A, B, C, or D.",A,choice,instructor generated executable Python expression
+G053,general,python,"What does this Python 3 code print?
+```python
+print(4 // 2)
+```
+A. 1
+B. 4
+C. 2
+D. 3
+Respond with only A, B, C, or D.",C,choice,instructor generated executable Python expression
+G054,general,python,"What does this Python 3 code print?
+```python
+print(sum([5, 9, 1]))
+```
+A. 17
+B. 16
+C. 14
+D. 15
+Respond with only A, B, C, or D.",D,choice,instructor generated executable Python expression
+G055,general,python,"What does this Python 3 code print?
+```python
+print((6 + 3) % 3)
+```
+A. 2
+B. 1
+C. 0
+D. -1
+Respond with only A, B, C, or D.",C,choice,instructor generated executable Python expression
+G056,general,python,"What does this Python 3 code print?
+```python
+print(7 ** 2)
+```
+A. 51
+B. 50
+C. 49
+D. 48
+Respond with only A, B, C, or D.",C,choice,instructor generated executable Python expression
+G057,general,python,"What does this Python 3 code print?
+```python
+print(len(""aaaaaaaa""))
+```
+A. 10
+B. 8
+C. 9
+D. 7
+Respond with only A, B, C, or D.",B,choice,instructor generated executable Python expression
+G058,general,python,"What does this Python 3 code print?
+```python
+print(2 // 2)
+```
+A. 3
+B. 0
+C. 1
+D. 2
+Respond with only A, B, C, or D.",C,choice,instructor generated executable Python expression
+G059,general,python,"What does this Python 3 code print?
+```python
+print(sum([3, 3, 1]))
+```
+A. 8
+B. 7
+C. 9
+D. 6
+Respond with only A, B, C, or D.",B,choice,instructor generated executable Python expression
+G060,general,python,"What does this Python 3 code print?
+```python
+print((4 + 5) % 3)
+```
+A. 1
+B. -1
+C. 0
+D. 2
+Respond with only A, B, C, or D.",C,choice,instructor generated executable Python expression
+G061,general,python,"What does this Python 3 code print?
+```python
+print(5 ** 2)
+```
+A. 24
+B. 26
+C. 27
+D. 25
+Respond with only A, B, C, or D.",D,choice,instructor generated executable Python expression
+G062,general,python,"What does this Python 3 code print?
+```python
+print(len(""aaaaaa""))
+```
+A. 8
+B. 6
+C. 5
+D. 7
+Respond with only A, B, C, or D.",B,choice,instructor generated executable Python expression
+G063,general,python,"What does this Python 3 code print?
+```python
+print(7 // 2)
+```
+A. 4
+B. 5
+C. 3
+D. 2
+Respond with only A, B, C, or D.",C,choice,instructor generated executable Python expression
+G064,general,python,"What does this Python 3 code print?
+```python
+print(sum([8, 5, 1]))
+```
+A. 15
+B. 16
+C. 13
+D. 14
+Respond with only A, B, C, or D.",D,choice,instructor generated executable Python expression
+G065,general,python,"What does this Python 3 code print?
+```python
+print((2 + 7) % 3)
+```
+A. -1
+B. 0
+C. 2
+D. 1
+Respond with only A, B, C, or D.",B,choice,instructor generated executable Python expression
+G066,general,python,"What does this Python 3 code print?
+```python
+print(3 ** 2)
+```
+A. 9
+B. 11
+C. 8
+D. 10
+Respond with only A, B, C, or D.",A,choice,instructor generated executable Python expression
+G067,general,python,"What does this Python 3 code print?
+```python
+print(len(""aaaa""))
+```
+A. 4
+B. 6
+C. 3
+D. 5
+Respond with only A, B, C, or D.",A,choice,instructor generated executable Python expression
+G068,general,python,"What does this Python 3 code print?
+```python
+print(5 // 2)
+```
+A. 4
+B. 1
+C. 3
+D. 2
+Respond with only A, B, C, or D.",D,choice,instructor generated executable Python expression
+G069,general,python,"What does this Python 3 code print?
+```python
+print(sum([6, 7, 1]))
+```
+A. 16
+B. 15
+C. 14
+D. 13
+Respond with only A, B, C, or D.",C,choice,instructor generated executable Python expression
+G070,general,python,"What does this Python 3 code print?
+```python
+print((7 + 9) % 3)
+```
+A. 0
+B. 2
+C. 1
+D. 3
+Respond with only A, B, C, or D.",C,choice,instructor generated executable Python expression
+G071,general,python,"What does this Python 3 code print?
+```python
+print(8 ** 2)
+```
+A. 63
+B. 66
+C. 65
+D. 64
+Respond with only A, B, C, or D.",D,choice,instructor generated executable Python expression
+G072,general,python,"What does this Python 3 code print?
+```python
+print(len(""aa""))
+```
+A. 2
+B. 3
+C. 4
+D. 1
+Respond with only A, B, C, or D.",A,choice,instructor generated executable Python expression
+G073,general,python,"What does this Python 3 code print?
+```python
+print(3 // 2)
+```
+A. 0
+B. 1
+C. 3
+D. 2
+Respond with only A, B, C, or D.",B,choice,instructor generated executable Python expression
+G074,general,python,"What does this Python 3 code print?
+```python
+print(sum([4, 9, 1]))
+```
+A. 15
+B. 13
+C. 16
+D. 14
+Respond with only A, B, C, or D.",D,choice,instructor generated executable Python expression
+G075,general,python,"What does this Python 3 code print?
+```python
+print((5 + 3) % 3)
+```
+A. 1
+B. 2
+C. 3
+D. 4
+Respond with only A, B, C, or D.",B,choice,instructor generated executable Python expression
+G076,general,reading,"Read the passage: ""Maya visited the library at 9:00. Maya carried a umbrella. After the visit, Maya went home.""
+Where did the person visit?
+A. cafe
+B. library
+C. park
+D. museum
+Respond with only A, B, C, or D.",B,choice,instructor generated reading comprehension
+G077,general,reading,"Read the passage: ""Noah visited the library at 10:00. Noah carried a backpack. After the visit, Noah went home.""
+What item did the person carry?
+A. backpack
+B. camera
+C. umbrella
+D. notebook
+Respond with only A, B, C, or D.",A,choice,instructor generated reading comprehension
+G078,general,reading,"Read the passage: ""Iris visited the library at 11:00. Iris carried a water bottle. After the visit, Iris went home.""
+At what time did the person arrive?
+A. 13:00
+B. 11:00
+C. 12:00
+D. 14:00
+Respond with only A, B, C, or D.",B,choice,instructor generated reading comprehension
+G079,general,reading,"Read the passage: ""Owen visited the library at 12:00. Owen carried a notebook. After the visit, Owen went home.""
+Where did the person visit?
+A. park
+B. museum
+C. cafe
+D. library
+Respond with only A, B, C, or D.",D,choice,instructor generated reading comprehension
+G080,general,reading,"Read the passage: ""Lina visited the library at 13:00. Lina carried a camera. After the visit, Lina went home.""
+What item did the person carry?
+A. umbrella
+B. notebook
+C. camera
+D. backpack
+Respond with only A, B, C, or D.",C,choice,instructor generated reading comprehension
+G081,general,reading,"Read the passage: ""Maya visited the museum at 14:00. Maya carried a umbrella. After the visit, Maya went home.""
+At what time did the person arrive?
+A. 16:00
+B. 14:00
+C. 17:00
+D. 15:00
+Respond with only A, B, C, or D.",B,choice,instructor generated reading comprehension
+G082,general,reading,"Read the passage: ""Noah visited the museum at 9:00. Noah carried a backpack. After the visit, Noah went home.""
+Where did the person visit?
+A. museum
+B. library
+C. cafe
+D. park
+Respond with only A, B, C, or D.",A,choice,instructor generated reading comprehension
+G083,general,reading,"Read the passage: ""Iris visited the museum at 10:00. Iris carried a water bottle. After the visit, Iris went home.""
+What item did the person carry?
+A. water bottle
+B. camera
+C. notebook
+D. umbrella
+Respond with only A, B, C, or D.",A,choice,instructor generated reading comprehension
+G084,general,reading,"Read the passage: ""Owen visited the museum at 11:00. Owen carried a notebook. After the visit, Owen went home.""
+At what time did the person arrive?
+A. 12:00
+B. 14:00
+C. 11:00
+D. 13:00
+Respond with only A, B, C, or D.",C,choice,instructor generated reading comprehension
+G085,general,reading,"Read the passage: ""Lina visited the museum at 12:00. Lina carried a camera. After the visit, Lina went home.""
+Where did the person visit?
+A. library
+B. museum
+C. park
+D. cafe
+Respond with only A, B, C, or D.",B,choice,instructor generated reading comprehension
+G086,general,reading,"Read the passage: ""Maya visited the park at 13:00. Maya carried a umbrella. After the visit, Maya went home.""
+What item did the person carry?
+A. notebook
+B. camera
+C. backpack
+D. umbrella
+Respond with only A, B, C, or D.",D,choice,instructor generated reading comprehension
+G087,general,reading,"Read the passage: ""Noah visited the park at 14:00. Noah carried a backpack. After the visit, Noah went home.""
+At what time did the person arrive?
+A. 17:00
+B. 16:00
+C. 15:00
+D. 14:00
+Respond with only A, B, C, or D.",D,choice,instructor generated reading comprehension
+G088,general,reading,"Read the passage: ""Iris visited the park at 9:00. Iris carried a water bottle. After the visit, Iris went home.""
+Where did the person visit?
+A. cafe
+B. museum
+C. library
+D. park
+Respond with only A, B, C, or D.",D,choice,instructor generated reading comprehension
+G089,general,reading,"Read the passage: ""Owen visited the park at 10:00. Owen carried a notebook. After the visit, Owen went home.""
+What item did the person carry?
+A. camera
+B. notebook
+C. backpack
+D. umbrella
+Respond with only A, B, C, or D.",B,choice,instructor generated reading comprehension
+G090,general,reading,"Read the passage: ""Lina visited the park at 11:00. Lina carried a camera. After the visit, Lina went home.""
+At what time did the person arrive?
+A. 13:00
+B. 14:00
+C. 12:00
+D. 11:00
+Respond with only A, B, C, or D.",D,choice,instructor generated reading comprehension
+G091,general,reading,"Read the passage: ""Maya visited the cafe at 12:00. Maya carried a umbrella. After the visit, Maya went home.""
+Where did the person visit?
+A. park
+B. museum
+C. library
+D. cafe
+Respond with only A, B, C, or D.",D,choice,instructor generated reading comprehension
+G092,general,reading,"Read the passage: ""Noah visited the cafe at 13:00. Noah carried a backpack. After the visit, Noah went home.""
+What item did the person carry?
+A. backpack
+B. camera
+C. umbrella
+D. notebook
+Respond with only A, B, C, or D.",A,choice,instructor generated reading comprehension
+G093,general,reading,"Read the passage: ""Iris visited the cafe at 14:00. Iris carried a water bottle. After the visit, Iris went home.""
+At what time did the person arrive?
+A. 15:00
+B. 17:00
+C. 16:00
+D. 14:00
+Respond with only A, B, C, or D.",D,choice,instructor generated reading comprehension
+G094,general,reading,"Read the passage: ""Owen visited the cafe at 9:00. Owen carried a notebook. After the visit, Owen went home.""
+Where did the person visit?
+A. library
+B. cafe
+C. museum
+D. park
+Respond with only A, B, C, or D.",B,choice,instructor generated reading comprehension
+G095,general,reading,"Read the passage: ""Lina visited the cafe at 10:00. Lina carried a camera. After the visit, Lina went home.""
+What item did the person carry?
+A. backpack
+B. umbrella
+C. notebook
+D. camera
+Respond with only A, B, C, or D.",D,choice,instructor generated reading comprehension
+G096,general,reading,"Read the passage: ""Maya visited the studio at 11:00. Maya carried a umbrella. After the visit, Maya went home.""
+At what time did the person arrive?
+A. 14:00
+B. 13:00
+C. 12:00
+D. 11:00
+Respond with only A, B, C, or D.",D,choice,instructor generated reading comprehension
+G097,general,reading,"Read the passage: ""Noah visited the studio at 12:00. Noah carried a backpack. After the visit, Noah went home.""
+Where did the person visit?
+A. museum
+B. studio
+C. library
+D. park
+Respond with only A, B, C, or D.",B,choice,instructor generated reading comprehension
+G098,general,reading,"Read the passage: ""Iris visited the studio at 13:00. Iris carried a water bottle. After the visit, Iris went home.""
+What item did the person carry?
+A. camera
+B. water bottle
+C. umbrella
+D. notebook
+Respond with only A, B, C, or D.",B,choice,instructor generated reading comprehension
+G099,general,reading,"Read the passage: ""Owen visited the studio at 14:00. Owen carried a notebook. After the visit, Owen went home.""
+At what time did the person arrive?
+A. 17:00
+B. 15:00
+C. 14:00
+D. 16:00
+Respond with only A, B, C, or D.",C,choice,instructor generated reading comprehension
+G100,general,reading,"Read the passage: ""Lina visited the studio at 9:00. Lina carried a camera. After the visit, Lina went home.""
+Where did the person visit?
+A. museum
+B. studio
+C. park
+D. library
+Respond with only A, B, C, or D.",B,choice,instructor generated reading comprehension

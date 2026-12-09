@@ -1,0 +1,16 @@
+test_id,category,question,expected_answer,base_response,base_correct,ft_B_response,ft_B_correct,status
+logic_01,logic,All roses are flowers. Some flowers fade quickly. Can we conclude that all roses fade quickly? Answer only Yes or No.,No,Yes,False,No.,False,same
+logic_02,logic,"If Alex is taller than Ben, and Ben is taller than Chris, is Alex taller than Chris? Answer only Yes or No.",Yes,Yes,True,No,False,regressed
+logic_03,logic,"If today is Monday, what day will it be three days from today?",Thursday,C,False,C,False,same
+logic_04,logic,Every musician in the group can read music. Sam is a musician in the group. Can Sam read music? Answer only Yes or No.,Yes,Yes,True,Yes.,False,regressed
+logic_05,logic,"A box is heavier than a book. The book is heavier than a pencil. Which is heaviest: box, book, or pencil?",box,C,False,C,False,same
+instruction_01,instruction_following,Respond with exactly the word BLUE and nothing else.,BLUE,Blue,True,Blue,True,same
+instruction_02,instruction_following,Write the numbers 1 through 3 separated only by commas with no spaces.,"1,2,3","1, 2, 3",False,"1,2,3",True,improved
+instruction_03,instruction_following,Convert the word hello to uppercase. Respond with only the converted word.,HELLO,HELLO,True,HELLO,True,same
+instruction_04,instruction_following,Return only the first letter of the word Apple.,A,A,True,A,True,same
+instruction_05,instruction_following,Respond with exactly two words: GOOD MORNING,GOOD MORNING,Good morning,True,Good morning,True,same
+extract_01,information_extraction,Jordan bought a red bicycle on Friday. What color was the bicycle? Answer with only the color.,red,red,True,red,True,same
+extract_02,information_extraction,The concert begins at 7 PM and doors open at 6 PM. What time does the concert begin? Answer only with the time.,7 PM,7 PM,True,7 PM,True,same
+extract_03,information_extraction,"Emma has three pets: a dog named Max, a cat named Luna, and a fish named Blue. What is the cat's name? Answer only with the name.",Luna,Luna,True,Luna,True,same
+extract_04,information_extraction,The laptop costs $800 while the tablet costs $500. How much does the tablet cost? Answer only with the dollar amount.,$500,$500,True,$500,True,same
+extract_05,information_extraction,Taylor traveled from Boston to Chicago and then from Chicago to Denver. What was the final city? Answer only with the city.,Denver,Denver,True,Denver,True,same

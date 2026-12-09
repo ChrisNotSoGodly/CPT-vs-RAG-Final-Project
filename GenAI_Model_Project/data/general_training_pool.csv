@@ -1,0 +1,401 @@
+prompt,completion,category,source_id,group_id
+Calculate 2 + 1. Give the final number.,3,math,MATH-0,math-0
+Calculate 3 + 8. Give the final number.,11,math,MATH-1,math-1
+Calculate 4 + 15. Give the final number.,19,math,MATH-2,math-2
+Calculate 5 + 5. Give the final number.,10,math,MATH-3,math-3
+Calculate 6 + 12. Give the final number.,18,math,MATH-4,math-4
+Calculate 7 + 2. Give the final number.,9,math,MATH-5,math-5
+Calculate 8 + 9. Give the final number.,17,math,MATH-6,math-6
+Calculate 9 + 16. Give the final number.,25,math,MATH-7,math-7
+Calculate 10 + 6. Give the final number.,16,math,MATH-8,math-8
+Calculate 11 + 13. Give the final number.,24,math,MATH-9,math-9
+Calculate 12 + 3. Give the final number.,15,math,MATH-10,math-10
+Calculate 13 + 10. Give the final number.,23,math,MATH-11,math-11
+Calculate 14 + 17. Give the final number.,31,math,MATH-12,math-12
+Calculate 15 + 7. Give the final number.,22,math,MATH-13,math-13
+Calculate 16 + 14. Give the final number.,30,math,MATH-14,math-14
+Calculate 17 + 4. Give the final number.,21,math,MATH-15,math-15
+Calculate 18 + 11. Give the final number.,29,math,MATH-16,math-16
+Calculate 19 + 1. Give the final number.,20,math,MATH-17,math-17
+Calculate 20 + 8. Give the final number.,28,math,MATH-18,math-18
+Calculate 21 + 15. Give the final number.,36,math,MATH-19,math-19
+Calculate 2 + 5. Give the final number.,7,math,MATH-20,math-20
+Calculate 3 + 12. Give the final number.,15,math,MATH-21,math-21
+Calculate 4 + 2. Give the final number.,6,math,MATH-22,math-22
+Calculate 5 + 9. Give the final number.,14,math,MATH-23,math-23
+Calculate 6 + 16. Give the final number.,22,math,MATH-24,math-24
+Calculate 7 + 6. Give the final number.,13,math,MATH-25,math-25
+Calculate 8 + 13. Give the final number.,21,math,MATH-26,math-26
+Calculate 9 + 3. Give the final number.,12,math,MATH-27,math-27
+Calculate 10 + 10. Give the final number.,20,math,MATH-28,math-28
+Calculate 11 + 17. Give the final number.,28,math,MATH-29,math-29
+Calculate 12 + 7. Give the final number.,19,math,MATH-30,math-30
+Calculate 13 + 14. Give the final number.,27,math,MATH-31,math-31
+Calculate 14 + 4. Give the final number.,18,math,MATH-32,math-32
+Calculate 15 + 11. Give the final number.,26,math,MATH-33,math-33
+Calculate 16 + 1. Give the final number.,17,math,MATH-34,math-34
+Calculate 17 + 8. Give the final number.,25,math,MATH-35,math-35
+Calculate 18 + 15. Give the final number.,33,math,MATH-36,math-36
+Calculate 19 + 5. Give the final number.,24,math,MATH-37,math-37
+Calculate 20 + 12. Give the final number.,32,math,MATH-38,math-38
+Calculate 21 + 2. Give the final number.,23,math,MATH-39,math-39
+Calculate 2 + 9. Give the final number.,11,math,MATH-40,math-40
+Calculate 3 + 16. Give the final number.,19,math,MATH-41,math-41
+Calculate 4 + 6. Give the final number.,10,math,MATH-42,math-42
+Calculate 5 + 13. Give the final number.,18,math,MATH-43,math-43
+Calculate 6 + 3. Give the final number.,9,math,MATH-44,math-44
+Calculate 7 + 10. Give the final number.,17,math,MATH-45,math-45
+Calculate 8 + 17. Give the final number.,25,math,MATH-46,math-46
+Calculate 9 + 7. Give the final number.,16,math,MATH-47,math-47
+Calculate 10 + 14. Give the final number.,24,math,MATH-48,math-48
+Calculate 11 + 4. Give the final number.,15,math,MATH-49,math-49
+Calculate 12 + 11. Give the final number.,23,math,MATH-50,math-50
+Calculate 13 + 1. Give the final number.,14,math,MATH-51,math-51
+Calculate 14 + 8. Give the final number.,22,math,MATH-52,math-52
+Calculate 15 + 15. Give the final number.,30,math,MATH-53,math-53
+Calculate 16 + 5. Give the final number.,21,math,MATH-54,math-54
+Calculate 17 + 12. Give the final number.,29,math,MATH-55,math-55
+Calculate 18 + 2. Give the final number.,20,math,MATH-56,math-56
+Calculate 19 + 9. Give the final number.,28,math,MATH-57,math-57
+Calculate 20 + 16. Give the final number.,36,math,MATH-58,math-58
+Calculate 21 + 6. Give the final number.,27,math,MATH-59,math-59
+Calculate 2 + 13. Give the final number.,15,math,MATH-60,math-60
+Calculate 3 + 3. Give the final number.,6,math,MATH-61,math-61
+Calculate 4 + 10. Give the final number.,14,math,MATH-62,math-62
+Calculate 5 + 17. Give the final number.,22,math,MATH-63,math-63
+Calculate 6 + 7. Give the final number.,13,math,MATH-64,math-64
+Calculate 7 + 14. Give the final number.,21,math,MATH-65,math-65
+Calculate 8 + 4. Give the final number.,12,math,MATH-66,math-66
+Calculate 9 + 11. Give the final number.,20,math,MATH-67,math-67
+Calculate 10 + 1. Give the final number.,11,math,MATH-68,math-68
+Calculate 11 + 8. Give the final number.,19,math,MATH-69,math-69
+Calculate 12 + 15. Give the final number.,27,math,MATH-70,math-70
+Calculate 13 + 5. Give the final number.,18,math,MATH-71,math-71
+Calculate 14 + 12. Give the final number.,26,math,MATH-72,math-72
+Calculate 15 + 2. Give the final number.,17,math,MATH-73,math-73
+Calculate 16 + 9. Give the final number.,25,math,MATH-74,math-74
+Calculate 17 + 16. Give the final number.,33,math,MATH-75,math-75
+Calculate 18 + 6. Give the final number.,24,math,MATH-76,math-76
+Calculate 19 + 13. Give the final number.,32,math,MATH-77,math-77
+Calculate 20 + 3. Give the final number.,23,math,MATH-78,math-78
+Calculate 21 + 10. Give the final number.,31,math,MATH-79,math-79
+Calculate 2 + 17. Give the final number.,19,math,MATH-80,math-80
+Calculate 3 + 7. Give the final number.,10,math,MATH-81,math-81
+Calculate 4 + 14. Give the final number.,18,math,MATH-82,math-82
+Calculate 5 + 4. Give the final number.,9,math,MATH-83,math-83
+Calculate 6 + 11. Give the final number.,17,math,MATH-84,math-84
+Calculate 7 + 1. Give the final number.,8,math,MATH-85,math-85
+Calculate 8 + 8. Give the final number.,16,math,MATH-86,math-86
+Calculate 9 + 15. Give the final number.,24,math,MATH-87,math-87
+Calculate 10 + 5. Give the final number.,15,math,MATH-88,math-88
+Calculate 11 + 12. Give the final number.,23,math,MATH-89,math-89
+Calculate 12 + 2. Give the final number.,14,math,MATH-90,math-90
+Calculate 13 + 9. Give the final number.,22,math,MATH-91,math-91
+Calculate 14 + 16. Give the final number.,30,math,MATH-92,math-92
+Calculate 15 + 6. Give the final number.,21,math,MATH-93,math-93
+Calculate 16 + 13. Give the final number.,29,math,MATH-94,math-94
+Calculate 17 + 3. Give the final number.,20,math,MATH-95,math-95
+Calculate 18 + 10. Give the final number.,28,math,MATH-96,math-96
+Calculate 19 + 17. Give the final number.,36,math,MATH-97,math-97
+Calculate 20 + 7. Give the final number.,27,math,MATH-98,math-98
+Calculate 21 + 14. Give the final number.,35,math,MATH-99,math-99
+What is the output of Python code `print(1 * 2)`?,2,python,PY-0,py-0
+What is the output of Python code `print(2 * 2)`?,4,python,PY-1,py-1
+What is the output of Python code `print(3 * 2)`?,6,python,PY-2,py-2
+What is the output of Python code `print(4 * 2)`?,8,python,PY-3,py-3
+What is the output of Python code `print(5 * 2)`?,10,python,PY-4,py-4
+What is the output of Python code `print(6 * 2)`?,12,python,PY-5,py-5
+What is the output of Python code `print(7 * 2)`?,14,python,PY-6,py-6
+What is the output of Python code `print(8 * 2)`?,16,python,PY-7,py-7
+What is the output of Python code `print(9 * 2)`?,18,python,PY-8,py-8
+What is the output of Python code `print(10 * 2)`?,20,python,PY-9,py-9
+What is the output of Python code `print(11 * 2)`?,22,python,PY-10,py-10
+What is the output of Python code `print(12 * 2)`?,24,python,PY-11,py-11
+What is the output of Python code `print(13 * 2)`?,26,python,PY-12,py-12
+What is the output of Python code `print(14 * 2)`?,28,python,PY-13,py-13
+What is the output of Python code `print(15 * 2)`?,30,python,PY-14,py-14
+What is the output of Python code `print(16 * 2)`?,32,python,PY-15,py-15
+What is the output of Python code `print(17 * 2)`?,34,python,PY-16,py-16
+What is the output of Python code `print(18 * 2)`?,36,python,PY-17,py-17
+What is the output of Python code `print(19 * 2)`?,38,python,PY-18,py-18
+What is the output of Python code `print(20 * 2)`?,40,python,PY-19,py-19
+What is the output of Python code `print(21 * 2)`?,42,python,PY-20,py-20
+What is the output of Python code `print(22 * 2)`?,44,python,PY-21,py-21
+What is the output of Python code `print(23 * 2)`?,46,python,PY-22,py-22
+What is the output of Python code `print(24 * 2)`?,48,python,PY-23,py-23
+What is the output of Python code `print(25 * 2)`?,50,python,PY-24,py-24
+What is the output of Python code `print(26 * 2)`?,52,python,PY-25,py-25
+What is the output of Python code `print(27 * 2)`?,54,python,PY-26,py-26
+What is the output of Python code `print(28 * 2)`?,56,python,PY-27,py-27
+What is the output of Python code `print(29 * 2)`?,58,python,PY-28,py-28
+What is the output of Python code `print(30 * 2)`?,60,python,PY-29,py-29
+What is the output of Python code `print(1 * 2)`?,2,python,PY-30,py-30
+What is the output of Python code `print(2 * 2)`?,4,python,PY-31,py-31
+What is the output of Python code `print(3 * 2)`?,6,python,PY-32,py-32
+What is the output of Python code `print(4 * 2)`?,8,python,PY-33,py-33
+What is the output of Python code `print(5 * 2)`?,10,python,PY-34,py-34
+What is the output of Python code `print(6 * 2)`?,12,python,PY-35,py-35
+What is the output of Python code `print(7 * 2)`?,14,python,PY-36,py-36
+What is the output of Python code `print(8 * 2)`?,16,python,PY-37,py-37
+What is the output of Python code `print(9 * 2)`?,18,python,PY-38,py-38
+What is the output of Python code `print(10 * 2)`?,20,python,PY-39,py-39
+What is the output of Python code `print(11 * 2)`?,22,python,PY-40,py-40
+What is the output of Python code `print(12 * 2)`?,24,python,PY-41,py-41
+What is the output of Python code `print(13 * 2)`?,26,python,PY-42,py-42
+What is the output of Python code `print(14 * 2)`?,28,python,PY-43,py-43
+What is the output of Python code `print(15 * 2)`?,30,python,PY-44,py-44
+What is the output of Python code `print(16 * 2)`?,32,python,PY-45,py-45
+What is the output of Python code `print(17 * 2)`?,34,python,PY-46,py-46
+What is the output of Python code `print(18 * 2)`?,36,python,PY-47,py-47
+What is the output of Python code `print(19 * 2)`?,38,python,PY-48,py-48
+What is the output of Python code `print(20 * 2)`?,40,python,PY-49,py-49
+What is the output of Python code `print(21 * 2)`?,42,python,PY-50,py-50
+What is the output of Python code `print(22 * 2)`?,44,python,PY-51,py-51
+What is the output of Python code `print(23 * 2)`?,46,python,PY-52,py-52
+What is the output of Python code `print(24 * 2)`?,48,python,PY-53,py-53
+What is the output of Python code `print(25 * 2)`?,50,python,PY-54,py-54
+What is the output of Python code `print(26 * 2)`?,52,python,PY-55,py-55
+What is the output of Python code `print(27 * 2)`?,54,python,PY-56,py-56
+What is the output of Python code `print(28 * 2)`?,56,python,PY-57,py-57
+What is the output of Python code `print(29 * 2)`?,58,python,PY-58,py-58
+What is the output of Python code `print(30 * 2)`?,60,python,PY-59,py-59
+What is the output of Python code `print(1 * 2)`?,2,python,PY-60,py-60
+What is the output of Python code `print(2 * 2)`?,4,python,PY-61,py-61
+What is the output of Python code `print(3 * 2)`?,6,python,PY-62,py-62
+What is the output of Python code `print(4 * 2)`?,8,python,PY-63,py-63
+What is the output of Python code `print(5 * 2)`?,10,python,PY-64,py-64
+What is the output of Python code `print(6 * 2)`?,12,python,PY-65,py-65
+What is the output of Python code `print(7 * 2)`?,14,python,PY-66,py-66
+What is the output of Python code `print(8 * 2)`?,16,python,PY-67,py-67
+What is the output of Python code `print(9 * 2)`?,18,python,PY-68,py-68
+What is the output of Python code `print(10 * 2)`?,20,python,PY-69,py-69
+What is the output of Python code `print(11 * 2)`?,22,python,PY-70,py-70
+What is the output of Python code `print(12 * 2)`?,24,python,PY-71,py-71
+What is the output of Python code `print(13 * 2)`?,26,python,PY-72,py-72
+What is the output of Python code `print(14 * 2)`?,28,python,PY-73,py-73
+What is the output of Python code `print(15 * 2)`?,30,python,PY-74,py-74
+What is the output of Python code `print(16 * 2)`?,32,python,PY-75,py-75
+What is the output of Python code `print(17 * 2)`?,34,python,PY-76,py-76
+What is the output of Python code `print(18 * 2)`?,36,python,PY-77,py-77
+What is the output of Python code `print(19 * 2)`?,38,python,PY-78,py-78
+What is the output of Python code `print(20 * 2)`?,40,python,PY-79,py-79
+What is the output of Python code `print(21 * 2)`?,42,python,PY-80,py-80
+What is the output of Python code `print(22 * 2)`?,44,python,PY-81,py-81
+What is the output of Python code `print(23 * 2)`?,46,python,PY-82,py-82
+What is the output of Python code `print(24 * 2)`?,48,python,PY-83,py-83
+What is the output of Python code `print(25 * 2)`?,50,python,PY-84,py-84
+What is the output of Python code `print(26 * 2)`?,52,python,PY-85,py-85
+What is the output of Python code `print(27 * 2)`?,54,python,PY-86,py-86
+What is the output of Python code `print(28 * 2)`?,56,python,PY-87,py-87
+What is the output of Python code `print(29 * 2)`?,58,python,PY-88,py-88
+What is the output of Python code `print(30 * 2)`?,60,python,PY-89,py-89
+What is the output of Python code `print(1 * 2)`?,2,python,PY-90,py-90
+What is the output of Python code `print(2 * 2)`?,4,python,PY-91,py-91
+What is the output of Python code `print(3 * 2)`?,6,python,PY-92,py-92
+What is the output of Python code `print(4 * 2)`?,8,python,PY-93,py-93
+What is the output of Python code `print(5 * 2)`?,10,python,PY-94,py-94
+What is the output of Python code `print(6 * 2)`?,12,python,PY-95,py-95
+What is the output of Python code `print(7 * 2)`?,14,python,PY-96,py-96
+What is the output of Python code `print(8 * 2)`?,16,python,PY-97,py-97
+What is the output of Python code `print(9 * 2)`?,18,python,PY-98,py-98
+What is the output of Python code `print(10 * 2)`?,20,python,PY-99,py-99
+"Read: ""The shopper bought 2 apples."" How many apples did the shopper buy?",2,reading,READ-0,read-0
+"Read: ""The shopper bought 3 pears."" How many pears did the shopper buy?",3,reading,READ-1,read-1
+"Read: ""The shopper bought 4 bananas."" How many bananas did the shopper buy?",4,reading,READ-2,read-2
+"Read: ""The shopper bought 5 oranges."" How many oranges did the shopper buy?",5,reading,READ-3,read-3
+"Read: ""The shopper bought 6 plums."" How many plums did the shopper buy?",6,reading,READ-4,read-4
+"Read: ""The shopper bought 7 apples."" How many apples did the shopper buy?",7,reading,READ-5,read-5
+"Read: ""The shopper bought 8 pears."" How many pears did the shopper buy?",8,reading,READ-6,read-6
+"Read: ""The shopper bought 9 bananas."" How many bananas did the shopper buy?",9,reading,READ-7,read-7
+"Read: ""The shopper bought 10 oranges."" How many oranges did the shopper buy?",10,reading,READ-8,read-8
+"Read: ""The shopper bought 2 plums."" How many plums did the shopper buy?",2,reading,READ-9,read-9
+"Read: ""The shopper bought 3 apples."" How many apples did the shopper buy?",3,reading,READ-10,read-10
+"Read: ""The shopper bought 4 pears."" How many pears did the shopper buy?",4,reading,READ-11,read-11
+"Read: ""The shopper bought 5 bananas."" How many bananas did the shopper buy?",5,reading,READ-12,read-12
+"Read: ""The shopper bought 6 oranges."" How many oranges did the shopper buy?",6,reading,READ-13,read-13
+"Read: ""The shopper bought 7 plums."" How many plums did the shopper buy?",7,reading,READ-14,read-14
+"Read: ""The shopper bought 8 apples."" How many apples did the shopper buy?",8,reading,READ-15,read-15
+"Read: ""The shopper bought 9 pears."" How many pears did the shopper buy?",9,reading,READ-16,read-16
+"Read: ""The shopper bought 10 bananas."" How many bananas did the shopper buy?",10,reading,READ-17,read-17
+"Read: ""The shopper bought 2 oranges."" How many oranges did the shopper buy?",2,reading,READ-18,read-18
+"Read: ""The shopper bought 3 plums."" How many plums did the shopper buy?",3,reading,READ-19,read-19
+"Read: ""The shopper bought 4 apples."" How many apples did the shopper buy?",4,reading,READ-20,read-20
+"Read: ""The shopper bought 5 pears."" How many pears did the shopper buy?",5,reading,READ-21,read-21
+"Read: ""The shopper bought 6 bananas."" How many bananas did the shopper buy?",6,reading,READ-22,read-22
+"Read: ""The shopper bought 7 oranges."" How many oranges did the shopper buy?",7,reading,READ-23,read-23
+"Read: ""The shopper bought 8 plums."" How many plums did the shopper buy?",8,reading,READ-24,read-24
+"Read: ""The shopper bought 9 apples."" How many apples did the shopper buy?",9,reading,READ-25,read-25
+"Read: ""The shopper bought 10 pears."" How many pears did the shopper buy?",10,reading,READ-26,read-26
+"Read: ""The shopper bought 2 bananas."" How many bananas did the shopper buy?",2,reading,READ-27,read-27
+"Read: ""The shopper bought 3 oranges."" How many oranges did the shopper buy?",3,reading,READ-28,read-28
+"Read: ""The shopper bought 4 plums."" How many plums did the shopper buy?",4,reading,READ-29,read-29
+"Read: ""The shopper bought 5 apples."" How many apples did the shopper buy?",5,reading,READ-30,read-30
+"Read: ""The shopper bought 6 pears."" How many pears did the shopper buy?",6,reading,READ-31,read-31
+"Read: ""The shopper bought 7 bananas."" How many bananas did the shopper buy?",7,reading,READ-32,read-32
+"Read: ""The shopper bought 8 oranges."" How many oranges did the shopper buy?",8,reading,READ-33,read-33
+"Read: ""The shopper bought 9 plums."" How many plums did the shopper buy?",9,reading,READ-34,read-34
+"Read: ""The shopper bought 10 apples."" How many apples did the shopper buy?",10,reading,READ-35,read-35
+"Read: ""The shopper bought 2 pears."" How many pears did the shopper buy?",2,reading,READ-36,read-36
+"Read: ""The shopper bought 3 bananas."" How many bananas did the shopper buy?",3,reading,READ-37,read-37
+"Read: ""The shopper bought 4 oranges."" How many oranges did the shopper buy?",4,reading,READ-38,read-38
+"Read: ""The shopper bought 5 plums."" How many plums did the shopper buy?",5,reading,READ-39,read-39
+"Read: ""The shopper bought 6 apples."" How many apples did the shopper buy?",6,reading,READ-40,read-40
+"Read: ""The shopper bought 7 pears."" How many pears did the shopper buy?",7,reading,READ-41,read-41
+"Read: ""The shopper bought 8 bananas."" How many bananas did the shopper buy?",8,reading,READ-42,read-42
+"Read: ""The shopper bought 9 oranges."" How many oranges did the shopper buy?",9,reading,READ-43,read-43
+"Read: ""The shopper bought 10 plums."" How many plums did the shopper buy?",10,reading,READ-44,read-44
+"Read: ""The shopper bought 2 apples."" How many apples did the shopper buy?",2,reading,READ-45,read-45
+"Read: ""The shopper bought 3 pears."" How many pears did the shopper buy?",3,reading,READ-46,read-46
+"Read: ""The shopper bought 4 bananas."" How many bananas did the shopper buy?",4,reading,READ-47,read-47
+"Read: ""The shopper bought 5 oranges."" How many oranges did the shopper buy?",5,reading,READ-48,read-48
+"Read: ""The shopper bought 6 plums."" How many plums did the shopper buy?",6,reading,READ-49,read-49
+"Read: ""The shopper bought 7 apples."" How many apples did the shopper buy?",7,reading,READ-50,read-50
+"Read: ""The shopper bought 8 pears."" How many pears did the shopper buy?",8,reading,READ-51,read-51
+"Read: ""The shopper bought 9 bananas."" How many bananas did the shopper buy?",9,reading,READ-52,read-52
+"Read: ""The shopper bought 10 oranges."" How many oranges did the shopper buy?",10,reading,READ-53,read-53
+"Read: ""The shopper bought 2 plums."" How many plums did the shopper buy?",2,reading,READ-54,read-54
+"Read: ""The shopper bought 3 apples."" How many apples did the shopper buy?",3,reading,READ-55,read-55
+"Read: ""The shopper bought 4 pears."" How many pears did the shopper buy?",4,reading,READ-56,read-56
+"Read: ""The shopper bought 5 bananas."" How many bananas did the shopper buy?",5,reading,READ-57,read-57
+"Read: ""The shopper bought 6 oranges."" How many oranges did the shopper buy?",6,reading,READ-58,read-58
+"Read: ""The shopper bought 7 plums."" How many plums did the shopper buy?",7,reading,READ-59,read-59
+"Read: ""The shopper bought 8 apples."" How many apples did the shopper buy?",8,reading,READ-60,read-60
+"Read: ""The shopper bought 9 pears."" How many pears did the shopper buy?",9,reading,READ-61,read-61
+"Read: ""The shopper bought 10 bananas."" How many bananas did the shopper buy?",10,reading,READ-62,read-62
+"Read: ""The shopper bought 2 oranges."" How many oranges did the shopper buy?",2,reading,READ-63,read-63
+"Read: ""The shopper bought 3 plums."" How many plums did the shopper buy?",3,reading,READ-64,read-64
+"Read: ""The shopper bought 4 apples."" How many apples did the shopper buy?",4,reading,READ-65,read-65
+"Read: ""The shopper bought 5 pears."" How many pears did the shopper buy?",5,reading,READ-66,read-66
+"Read: ""The shopper bought 6 bananas."" How many bananas did the shopper buy?",6,reading,READ-67,read-67
+"Read: ""The shopper bought 7 oranges."" How many oranges did the shopper buy?",7,reading,READ-68,read-68
+"Read: ""The shopper bought 8 plums."" How many plums did the shopper buy?",8,reading,READ-69,read-69
+"Read: ""The shopper bought 9 apples."" How many apples did the shopper buy?",9,reading,READ-70,read-70
+"Read: ""The shopper bought 10 pears."" How many pears did the shopper buy?",10,reading,READ-71,read-71
+"Read: ""The shopper bought 2 bananas."" How many bananas did the shopper buy?",2,reading,READ-72,read-72
+"Read: ""The shopper bought 3 oranges."" How many oranges did the shopper buy?",3,reading,READ-73,read-73
+"Read: ""The shopper bought 4 plums."" How many plums did the shopper buy?",4,reading,READ-74,read-74
+"Read: ""The shopper bought 5 apples."" How many apples did the shopper buy?",5,reading,READ-75,read-75
+"Read: ""The shopper bought 6 pears."" How many pears did the shopper buy?",6,reading,READ-76,read-76
+"Read: ""The shopper bought 7 bananas."" How many bananas did the shopper buy?",7,reading,READ-77,read-77
+"Read: ""The shopper bought 8 oranges."" How many oranges did the shopper buy?",8,reading,READ-78,read-78
+"Read: ""The shopper bought 9 plums."" How many plums did the shopper buy?",9,reading,READ-79,read-79
+"Read: ""The shopper bought 10 apples."" How many apples did the shopper buy?",10,reading,READ-80,read-80
+"Read: ""The shopper bought 2 pears."" How many pears did the shopper buy?",2,reading,READ-81,read-81
+"Read: ""The shopper bought 3 bananas."" How many bananas did the shopper buy?",3,reading,READ-82,read-82
+"Read: ""The shopper bought 4 oranges."" How many oranges did the shopper buy?",4,reading,READ-83,read-83
+"Read: ""The shopper bought 5 plums."" How many plums did the shopper buy?",5,reading,READ-84,read-84
+"Read: ""The shopper bought 6 apples."" How many apples did the shopper buy?",6,reading,READ-85,read-85
+"Read: ""The shopper bought 7 pears."" How many pears did the shopper buy?",7,reading,READ-86,read-86
+"Read: ""The shopper bought 8 bananas."" How many bananas did the shopper buy?",8,reading,READ-87,read-87
+"Read: ""The shopper bought 9 oranges."" How many oranges did the shopper buy?",9,reading,READ-88,read-88
+"Read: ""The shopper bought 10 plums."" How many plums did the shopper buy?",10,reading,READ-89,read-89
+"Read: ""The shopper bought 2 apples."" How many apples did the shopper buy?",2,reading,READ-90,read-90
+"Read: ""The shopper bought 3 pears."" How many pears did the shopper buy?",3,reading,READ-91,read-91
+"Read: ""The shopper bought 4 bananas."" How many bananas did the shopper buy?",4,reading,READ-92,read-92
+"Read: ""The shopper bought 5 oranges."" How many oranges did the shopper buy?",5,reading,READ-93,read-93
+"Read: ""The shopper bought 6 plums."" How many plums did the shopper buy?",6,reading,READ-94,read-94
+"Read: ""The shopper bought 7 apples."" How many apples did the shopper buy?",7,reading,READ-95,read-95
+"Read: ""The shopper bought 8 pears."" How many pears did the shopper buy?",8,reading,READ-96,read-96
+"Read: ""The shopper bought 9 bananas."" How many bananas did the shopper buy?",9,reading,READ-97,read-97
+"Read: ""The shopper bought 10 oranges."" How many oranges did the shopper buy?",10,reading,READ-98,read-98
+"Read: ""The shopper bought 2 plums."" How many plums did the shopper buy?",2,reading,READ-99,read-99
+What planet do humans live on?,Earth,general_knowledge,GK-0,gk-0
+What is frozen water called?,Ice,general_knowledge,GK-1,gk-1
+What gas do plants absorb in photosynthesis?,Carbon dioxide,general_knowledge,GK-2,gk-2
+What is the largest ocean on Earth?,Pacific Ocean,general_knowledge,GK-3,gk-3
+How many days are in a standard week?,7,general_knowledge,GK-4,gk-4
+What star does Earth orbit?,The Sun,general_knowledge,GK-5,gk-5
+What instrument measures temperature?,Thermometer,general_knowledge,GK-6,gk-6
+What do bees make from nectar?,Honey,general_knowledge,GK-7,gk-7
+Which shape has three sides?,Triangle,general_knowledge,GK-8,gk-8
+What is the chemical symbol for water?,H2O,general_knowledge,GK-9,gk-9
+What planet do humans live on?,Earth,general_knowledge,GK-10,gk-0
+What is frozen water called?,Ice,general_knowledge,GK-11,gk-1
+What gas do plants absorb in photosynthesis?,Carbon dioxide,general_knowledge,GK-12,gk-2
+What is the largest ocean on Earth?,Pacific Ocean,general_knowledge,GK-13,gk-3
+How many days are in a standard week?,7,general_knowledge,GK-14,gk-4
+What star does Earth orbit?,The Sun,general_knowledge,GK-15,gk-5
+What instrument measures temperature?,Thermometer,general_knowledge,GK-16,gk-6
+What do bees make from nectar?,Honey,general_knowledge,GK-17,gk-7
+Which shape has three sides?,Triangle,general_knowledge,GK-18,gk-8
+What is the chemical symbol for water?,H2O,general_knowledge,GK-19,gk-9
+What planet do humans live on?,Earth,general_knowledge,GK-20,gk-0
+What is frozen water called?,Ice,general_knowledge,GK-21,gk-1
+What gas do plants absorb in photosynthesis?,Carbon dioxide,general_knowledge,GK-22,gk-2
+What is the largest ocean on Earth?,Pacific Ocean,general_knowledge,GK-23,gk-3
+How many days are in a standard week?,7,general_knowledge,GK-24,gk-4
+What star does Earth orbit?,The Sun,general_knowledge,GK-25,gk-5
+What instrument measures temperature?,Thermometer,general_knowledge,GK-26,gk-6
+What do bees make from nectar?,Honey,general_knowledge,GK-27,gk-7
+Which shape has three sides?,Triangle,general_knowledge,GK-28,gk-8
+What is the chemical symbol for water?,H2O,general_knowledge,GK-29,gk-9
+What planet do humans live on?,Earth,general_knowledge,GK-30,gk-0
+What is frozen water called?,Ice,general_knowledge,GK-31,gk-1
+What gas do plants absorb in photosynthesis?,Carbon dioxide,general_knowledge,GK-32,gk-2
+What is the largest ocean on Earth?,Pacific Ocean,general_knowledge,GK-33,gk-3
+How many days are in a standard week?,7,general_knowledge,GK-34,gk-4
+What star does Earth orbit?,The Sun,general_knowledge,GK-35,gk-5
+What instrument measures temperature?,Thermometer,general_knowledge,GK-36,gk-6
+What do bees make from nectar?,Honey,general_knowledge,GK-37,gk-7
+Which shape has three sides?,Triangle,general_knowledge,GK-38,gk-8
+What is the chemical symbol for water?,H2O,general_knowledge,GK-39,gk-9
+What planet do humans live on?,Earth,general_knowledge,GK-40,gk-0
+What is frozen water called?,Ice,general_knowledge,GK-41,gk-1
+What gas do plants absorb in photosynthesis?,Carbon dioxide,general_knowledge,GK-42,gk-2
+What is the largest ocean on Earth?,Pacific Ocean,general_knowledge,GK-43,gk-3
+How many days are in a standard week?,7,general_knowledge,GK-44,gk-4
+What star does Earth orbit?,The Sun,general_knowledge,GK-45,gk-5
+What instrument measures temperature?,Thermometer,general_knowledge,GK-46,gk-6
+What do bees make from nectar?,Honey,general_knowledge,GK-47,gk-7
+Which shape has three sides?,Triangle,general_knowledge,GK-48,gk-8
+What is the chemical symbol for water?,H2O,general_knowledge,GK-49,gk-9
+What planet do humans live on?,Earth,general_knowledge,GK-50,gk-0
+What is frozen water called?,Ice,general_knowledge,GK-51,gk-1
+What gas do plants absorb in photosynthesis?,Carbon dioxide,general_knowledge,GK-52,gk-2
+What is the largest ocean on Earth?,Pacific Ocean,general_knowledge,GK-53,gk-3
+How many days are in a standard week?,7,general_knowledge,GK-54,gk-4
+What star does Earth orbit?,The Sun,general_knowledge,GK-55,gk-5
+What instrument measures temperature?,Thermometer,general_knowledge,GK-56,gk-6
+What do bees make from nectar?,Honey,general_knowledge,GK-57,gk-7
+Which shape has three sides?,Triangle,general_knowledge,GK-58,gk-8
+What is the chemical symbol for water?,H2O,general_knowledge,GK-59,gk-9
+What planet do humans live on?,Earth,general_knowledge,GK-60,gk-0
+What is frozen water called?,Ice,general_knowledge,GK-61,gk-1
+What gas do plants absorb in photosynthesis?,Carbon dioxide,general_knowledge,GK-62,gk-2
+What is the largest ocean on Earth?,Pacific Ocean,general_knowledge,GK-63,gk-3
+How many days are in a standard week?,7,general_knowledge,GK-64,gk-4
+What star does Earth orbit?,The Sun,general_knowledge,GK-65,gk-5
+What instrument measures temperature?,Thermometer,general_knowledge,GK-66,gk-6
+What do bees make from nectar?,Honey,general_knowledge,GK-67,gk-7
+Which shape has three sides?,Triangle,general_knowledge,GK-68,gk-8
+What is the chemical symbol for water?,H2O,general_knowledge,GK-69,gk-9
+What planet do humans live on?,Earth,general_knowledge,GK-70,gk-0
+What is frozen water called?,Ice,general_knowledge,GK-71,gk-1
+What gas do plants absorb in photosynthesis?,Carbon dioxide,general_knowledge,GK-72,gk-2
+What is the largest ocean on Earth?,Pacific Ocean,general_knowledge,GK-73,gk-3
+How many days are in a standard week?,7,general_knowledge,GK-74,gk-4
+What star does Earth orbit?,The Sun,general_knowledge,GK-75,gk-5
+What instrument measures temperature?,Thermometer,general_knowledge,GK-76,gk-6
+What do bees make from nectar?,Honey,general_knowledge,GK-77,gk-7
+Which shape has three sides?,Triangle,general_knowledge,GK-78,gk-8
+What is the chemical symbol for water?,H2O,general_knowledge,GK-79,gk-9
+What planet do humans live on?,Earth,general_knowledge,GK-80,gk-0
+What is frozen water called?,Ice,general_knowledge,GK-81,gk-1
+What gas do plants absorb in photosynthesis?,Carbon dioxide,general_knowledge,GK-82,gk-2
+What is the largest ocean on Earth?,Pacific Ocean,general_knowledge,GK-83,gk-3
+How many days are in a standard week?,7,general_knowledge,GK-84,gk-4
+What star does Earth orbit?,The Sun,general_knowledge,GK-85,gk-5
+What instrument measures temperature?,Thermometer,general_knowledge,GK-86,gk-6
+What do bees make from nectar?,Honey,general_knowledge,GK-87,gk-7
+Which shape has three sides?,Triangle,general_knowledge,GK-88,gk-8
+What is the chemical symbol for water?,H2O,general_knowledge,GK-89,gk-9
+What planet do humans live on?,Earth,general_knowledge,GK-90,gk-0
+What is frozen water called?,Ice,general_knowledge,GK-91,gk-1
+What gas do plants absorb in photosynthesis?,Carbon dioxide,general_knowledge,GK-92,gk-2
+What is the largest ocean on Earth?,Pacific Ocean,general_knowledge,GK-93,gk-3
+How many days are in a standard week?,7,general_knowledge,GK-94,gk-4
+What star does Earth orbit?,The Sun,general_knowledge,GK-95,gk-5
+What instrument measures temperature?,Thermometer,general_knowledge,GK-96,gk-6
+What do bees make from nectar?,Honey,general_knowledge,GK-97,gk-7
+Which shape has three sides?,Triangle,general_knowledge,GK-98,gk-8
+What is the chemical symbol for water?,H2O,general_knowledge,GK-99,gk-9

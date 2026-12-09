@@ -1,0 +1,1 @@
+Updated both notebooks from the uploaded tested bases in the previous package; changed instruction markdown and one pre-training print/audit block only. All notebook code cells pass Python AST parsing and nbformat validation. Training and RAG GPU runtime have not been rerun. The three converters were preserved. DOCX rendered for layout checks.

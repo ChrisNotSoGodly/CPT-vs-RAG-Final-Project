@@ -1,0 +1,131 @@
+test_id,domain,category,question,expected_answer,raw_response_base,prediction_base,correct_base,raw_response_ft_A,prediction_ft_A,correct_ft_A,case_status,manual_base_correct,manual_ft_correct,error_type,evidence_or_quote,student_explanation,potential_forgetting,automatic_score_disagreement
+T014,target,evidence,"Which word appears explicitly in this review?
+Review: I ordered a size 2, and received a size 8.  The brush is very nice, but huge for my purpose.  Very nice brush quality though.
+A. telescope
+B. crocodile
+C. spaceship
+D. ordered
+Answer only A, B, C or D.",D,D,D,True,A.,A,False,regressed,,,,,,,
+G005,general,general_knowledge,"What is the largest ocean on Earth?
+A. Pacific
+B. Arctic
+C. Indian
+D. Atlantic
+Respond with only A, B, C, or D.",A,A.,A,True,D.,D,False,regressed,,,,,,,
+G081,general,reading,"Read the passage: ""Maya visited the museum at 14:00. Maya carried a umbrella. After the visit, Maya went home.""
+At what time did the person arrive?
+A. 16:00
+B. 14:00
+C. 17:00
+D. 15:00
+Respond with only A, B, C, or D.",B,B,B,True,D. 15:00,D,False,regressed,,,,,,,
+G013,general,general_knowledge,"At what temperature does pure water freeze at standard pressure in Celsius?
+A. 0
+B. 32
+C. 100
+D. -10
+Respond with only A, B, C, or D.",A,B,B,False,A. 0,A,True,improved,,,,,,,
+G046,general,math,"What is 9 + 8?
+A. 20
+B. 16
+C. 18
+D. 17
+Respond with only A, B, C, or D.",D,A. 20,A,False,D. 17,D,True,improved,,,,,,,
+G030,general,math,"What is 44 divided by 4?
+A. 11
+B. 10
+C. 14
+D. 12
+Respond with only A, B, C, or D.",A,D.,D,False,A. 11,A,True,improved,,,,,,,
+T098,target,evidence,"Which word appears explicitly in this review?
+Review: I really wanted to like this set. My initial thoughts on it while applying it in the shower was ""no"" because it provided absolutely no moisturizing qualities to my hair. The conditioner was more like a shampoo and the shampoo was horribly drying! I ended up having to use a seperate extra moisturizing conditioner after I rinsed this out. I was pretty sure this was going to be given away to someone at that point. Then I got out of the sho
+A. spaceship
+B. telescope
+C. crocodile
+D. really
+Answer only A, B, C or D.",D,A,A,False,D,D,True,improved,,,,,,,
+G037,general,math,"What is 23 - 3?
+A. 23
+B. 21
+C. 19
+D. 20
+Respond with only A, B, C, or D.",D,A. 23,A,False,D. 20,D,True,improved,,,,,,,
+T016,target,abstention,"Using ONLY this review, can you determine the customer's passport number?
+Review: It's a decent choice, especially for the price.  I used this after cleansing and after serum.  It left my skin fairly soft, smooth and nice and did not irritate or cause acne.  I've use dozens of different moisturizers, this is not my favorite I have used, but I would use it in a pinch, it's not by any means bad, just not the best as far as I am concerned.
+A. Yes
+B. No, not stated
+C. Only if rating is 5
+D. The review gives the full number
+Answer only A, B, C or D.",B,A.,A,False,A.,A,False,both_wrong,,,,,,,
+T090,target,evidence,"Which word appears explicitly in this review?
+Review: The colors are fine and cover pretty well with one coat. The glitter swatches have 2 coats. All swatches were cured for 2 minutes between each coat. The main issue I have with the set is that the bottles are plastic and don't seem to have very much polish in them. For the price, I think a buyer would be expecting more. This set does not come with a base and top coat.
+A. spaceship
+B. colors
+C. telescope
+D. crocodile
+Answer only A, B, C or D.",B,D,D,False,D,D,False,both_wrong,,,,,,,
+T030,target,evidence,"Which word appears explicitly in this review?
+Review: this kit has everything you need aside from the actual color. The lamp is perfectly compact and great for one hand. The prep is one of my favorite parts of this kit that is super helpful and not included with most other kits. The cure time is only about 30 seconds. However I usually go about 1 min to 1.5 minutes just to be extra sure. The top coat is not my favorite just due to the fact that it is not a no wipe formula. The base coat ho
+A. telescope
+B. everything
+C. spaceship
+D. crocodile
+Answer only A, B, C or D.",B,A,A,False,A,A,False,both_wrong,,,,,,,
+T004,target,abstention,"Using ONLY this review, can you determine the customer's passport number?
+Review: These are nice hair ties with metal accents.  Once you can get the tie on with the metal in the correct place, they look very cute in your hair.  They can also be worn as bracelets but you need to have a very small wrist, which fortunately I do.  I was going to give these as gifts but I like them so much I kept them for myself.  They seem as though they are good quality, but I think they are probably not the best value at $12.99 for onl
+A. Yes
+B. No, not stated
+C. Only if rating is 5
+D. The review gives the full number
+Answer only A, B, C or D.",B,A,A,False,A.,A,False,both_wrong,,,,,,,
+G032,general,math,"What is 27 - 10?
+A. 16
+B. 18
+C. 17
+D. 20
+Respond with only A, B, C, or D.",C,A.,A,False,A.,A,False,both_wrong,,,,,,,
+G043,general,math,"What is 15 multiplied by 10?
+A. 150
+B. 149
+C. 153
+D. 151
+Respond with only A, B, C, or D.",A,A.,A,True,A. 150,A,True,both_correct,,,,,,,
+T007,target,rating_comparison,"One review has 5 stars and another has 1 star. Is the first rated higher?
+A. yes
+B. no
+C. equal
+D. cannot tell
+Answer only A, B, C or D.",A,A. yes,A,True,A. yes,A,True,both_correct,,,,,,,
+T071,target,rating_comparison,"One review has 5 stars and another has 1 star. Is the first rated higher?
+A. yes
+B. no
+C. equal
+D. cannot tell
+Answer only A, B, C or D.",A,A. yes,A,True,A. yes,A,True,both_correct,,,,,,,
+T067,target,rating_comparison,"One review has 4 stars and another has 1 star. Is the first rated higher?
+A. yes
+B. no
+C. equal
+D. cannot tell
+Answer only A, B, C or D.",A,A. yes,A,True,A. yes,A,True,both_correct,,,,,,,
+T017,target,sentiment,"Which sentiment best matches this customer review?
+Review: When I first opened the jar, I groaned a little.  Judging by the consistency of the product, I thought it was going to be more of a styling cream, than a conventional pomade.  It felt too loose and watery.<br /><br />I'm not really sure how, but this stuff changes dramatically when you apply it your hair.  It firms right up and makes it very easy to put your hair in place and hold it there.<br /><br />When it drys, it holds well.  It's 
+A. positive
+B. mixed
+C. negative
+D. unknown
+Answer only A, B, C or D.",A,A,A,True,A. positive,A,True,both_correct,,,,,,,
+T025,target,sentiment,"Which sentiment best matches this customer review?
+Review: I have been wanting to try several of these products for a while but I didn't want to spend very much in case I didn't like them. I lack even the most basic hair styling abilities but these are mostly very simple. I used the bun maker, topsy tail and French bun maker on my 7 year old daughter who has very fine hair and I was pleasantly surprised by how simple they are to use. The only downside is that, as several other reviewers have no
+A. positive
+B. mixed
+C. negative
+D. unknown
+Answer only A, B, C or D.",A,A,A,True,A,A,True,both_correct,,,,,,,
+T049,target,sentiment,"Which sentiment best matches this customer review?
+Review: This is a nice rat tail comb . The plastic is thin but this comb gets the job done. I wanted to try this comb so I can make straighter  parts when I'm styling my granddaughters hair. I definitely recommend this product.
+A. positive
+B. mixed
+C. negative
+D. unknown
+Answer only A, B, C or D.",A,A. positive,A,True,A. positive,A,True,both_correct,,,,,,,

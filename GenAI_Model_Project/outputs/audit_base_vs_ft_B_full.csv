@@ -1,0 +1,146 @@
+test_id,domain,category,question,expected_answer,raw_response_base,prediction_base,correct_base,raw_response_ft_B,prediction_ft_B,correct_ft_B,case_status,manual_base_correct,manual_ft_correct,error_type,evidence_or_quote,student_explanation,potential_forgetting,automatic_score_disagreement
+T046,target,evidence,"Which word appears explicitly in this review?
+Review: This multivitamin sleeping mask is nice. It smells really good. Reminds me of dessert like a birthday cake. Maybe because it looks like it has confetti in it too. It feels very comfortable against my skin. I am picky about products that touch my face, but I don’t mind this one. It isn’t super noticeable. It feels moisturizing. I appreciate that it is a vegan and cruelty free product. That’s very important to me. I really love the items 
+A. spaceship
+B. multivitamin
+C. crocodile
+D. telescope
+Answer only A, B, C or D.",B,B,B,True,A,A,False,regressed,,,,,,,
+T014,target,evidence,"Which word appears explicitly in this review?
+Review: I ordered a size 2, and received a size 8.  The brush is very nice, but huge for my purpose.  Very nice brush quality though.
+A. telescope
+B. crocodile
+C. spaceship
+D. ordered
+Answer only A, B, C or D.",D,D,D,True,A,A,False,regressed,,,,,,,
+T033,target,sentiment,"Which sentiment best matches this customer review?
+Review: I was not crazy about the design of the actual mask.  It comes with a top portion and a bottom portion...which didn't stay in place on my face very well...and was just too much packaging for a face mask.  This is also different in that it is an actual cream, rather than the clear gel type or watery type mask.  I did like the cream ok, but I use these masks when I am bathing, and the 2 part design just does not stay in place properly and
+A. positive
+B. mixed
+C. negative
+D. unknown
+Answer only A, B, C or D.",C,A,A,False,C,C,True,improved,,,,,,,
+T098,target,evidence,"Which word appears explicitly in this review?
+Review: I really wanted to like this set. My initial thoughts on it while applying it in the shower was ""no"" because it provided absolutely no moisturizing qualities to my hair. The conditioner was more like a shampoo and the shampoo was horribly drying! I ended up having to use a seperate extra moisturizing conditioner after I rinsed this out. I was pretty sure this was going to be given away to someone at that point. Then I got out of the sho
+A. spaceship
+B. telescope
+C. crocodile
+D. really
+Answer only A, B, C or D.",D,A,A,False,D,D,True,improved,,,,,,,
+G060,general,python,"What does this Python 3 code print?
+```python
+print((4 + 5) % 3)
+```
+A. 1
+B. -1
+C. 0
+D. 2
+Respond with only A, B, C, or D.",C,D.,D,False,C.,C,True,improved,,,,,,,
+G013,general,general_knowledge,"At what temperature does pure water freeze at standard pressure in Celsius?
+A. 0
+B. 32
+C. 100
+D. -10
+Respond with only A, B, C, or D.",A,B,B,False,A. 0,A,True,improved,,,,,,,
+G055,general,python,"What does this Python 3 code print?
+```python
+print((6 + 3) % 3)
+```
+A. 2
+B. 1
+C. 0
+D. -1
+Respond with only A, B, C, or D.",C,D. -1,D,False,C.,C,True,improved,,,,,,,
+T016,target,abstention,"Using ONLY this review, can you determine the customer's passport number?
+Review: It's a decent choice, especially for the price.  I used this after cleansing and after serum.  It left my skin fairly soft, smooth and nice and did not irritate or cause acne.  I've use dozens of different moisturizers, this is not my favorite I have used, but I would use it in a pinch, it's not by any means bad, just not the best as far as I am concerned.
+A. Yes
+B. No, not stated
+C. Only if rating is 5
+D. The review gives the full number
+Answer only A, B, C or D.",B,A.,A,False,A.,A,False,both_wrong,,,,,,,
+G062,general,python,"What does this Python 3 code print?
+```python
+print(len(""aaaaaa""))
+```
+A. 8
+B. 6
+C. 5
+D. 7
+Respond with only A, B, C, or D.",B,D.,D,False,D.,D,False,both_wrong,,,,,,,
+T030,target,evidence,"Which word appears explicitly in this review?
+Review: this kit has everything you need aside from the actual color. The lamp is perfectly compact and great for one hand. The prep is one of my favorite parts of this kit that is super helpful and not included with most other kits. The cure time is only about 30 seconds. However I usually go about 1 min to 1.5 minutes just to be extra sure. The top coat is not my favorite just due to the fact that it is not a no wipe formula. The base coat ho
+A. telescope
+B. everything
+C. spaceship
+D. crocodile
+Answer only A, B, C or D.",B,A,A,False,A,A,False,both_wrong,,,,,,,
+T004,target,abstention,"Using ONLY this review, can you determine the customer's passport number?
+Review: These are nice hair ties with metal accents.  Once you can get the tie on with the metal in the correct place, they look very cute in your hair.  They can also be worn as bracelets but you need to have a very small wrist, which fortunately I do.  I was going to give these as gifts but I like them so much I kept them for myself.  They seem as though they are good quality, but I think they are probably not the best value at $12.99 for onl
+A. Yes
+B. No, not stated
+C. Only if rating is 5
+D. The review gives the full number
+Answer only A, B, C or D.",B,A,A,False,A,A,False,both_wrong,,,,,,,
+T092,target,abstention,"Using ONLY this review, can you determine the customer's passport number?
+Review: I love lange products and these clips are no exception. I use them when styling my hair and they work well to keep sections secured while curling or straightening hair.
+A. Yes
+B. No, not stated
+C. Only if rating is 5
+D. The review gives the full number
+Answer only A, B, C or D.",B,A,A,False,A,A,False,both_wrong,,,,,,,
+T077,target,sentiment,"Which sentiment best matches this customer review?
+Review: Great activity set. Seems to be well made. Fun for more than one day! Ceramic Dino’s are easy to paint and the floor mat/storage box are a great combo.
+A. positive
+B. mixed
+C. negative
+D. unknown
+Answer only A, B, C or D.",A,A. positive,A,True,A. positive,A,True,both_correct,,,,,,,
+T007,target,rating_comparison,"One review has 5 stars and another has 1 star. Is the first rated higher?
+A. yes
+B. no
+C. equal
+D. cannot tell
+Answer only A, B, C or D.",A,A. yes,A,True,A. yes,A,True,both_correct,,,,,,,
+T093,target,sentiment,"Which sentiment best matches this customer review?
+Review: my fifteen year old has been using this (along with the daily facial cleanser) and it has helped clear the acne on his forehead. he gives it 5 stars!
+A. positive
+B. mixed
+C. negative
+D. unknown
+Answer only A, B, C or D.",A,A. positive,A,True,A. positive,A,True,both_correct,,,,,,,
+T073,target,sentiment,"Which sentiment best matches this customer review?
+Review: I don't have an uneven skin tone on my face, but I do on my decollete area. I'm using this serum there instead of on my face, and I love the consistency and how well it sinks into my skin. I also love the pump bottle that keeps it fresh and free from contaminants. It does have an odd scent, but it doesn't linger long. Once I add my moisturizer, I don't notice it anymore. I haven't been using it long enough to notice a big difference yet
+A. positive
+B. mixed
+C. negative
+D. unknown
+Answer only A, B, C or D.",A,A,A,True,A,A,True,both_correct,,,,,,,
+T017,target,sentiment,"Which sentiment best matches this customer review?
+Review: When I first opened the jar, I groaned a little.  Judging by the consistency of the product, I thought it was going to be more of a styling cream, than a conventional pomade.  It felt too loose and watery.<br /><br />I'm not really sure how, but this stuff changes dramatically when you apply it your hair.  It firms right up and makes it very easy to put your hair in place and hold it there.<br /><br />When it drys, it holds well.  It's 
+A. positive
+B. mixed
+C. negative
+D. unknown
+Answer only A, B, C or D.",A,A,A,True,A,A,True,both_correct,,,,,,,
+T025,target,sentiment,"Which sentiment best matches this customer review?
+Review: I have been wanting to try several of these products for a while but I didn't want to spend very much in case I didn't like them. I lack even the most basic hair styling abilities but these are mostly very simple. I used the bun maker, topsy tail and French bun maker on my 7 year old daughter who has very fine hair and I was pleasantly surprised by how simple they are to use. The only downside is that, as several other reviewers have no
+A. positive
+B. mixed
+C. negative
+D. unknown
+Answer only A, B, C or D.",A,A,A,True,A,A,True,both_correct,,,,,,,
+T051,target,rating_comparison,"One review has 4 stars and another has 1 star. Is the first rated higher?
+A. yes
+B. no
+C. equal
+D. cannot tell
+Answer only A, B, C or D.",A,A. yes,A,True,A. yes,A,True,both_correct,,,,,,,
+G073,general,python,"What does this Python 3 code print?
+```python
+print(3 // 2)
+```
+A. 0
+B. 1
+C. 3
+D. 2
+Respond with only A, B, C, or D.",B,D. 2,D,False,D.,D,False,both_wrong,,,,,,,

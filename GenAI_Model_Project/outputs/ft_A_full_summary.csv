@@ -1,0 +1,9 @@
+domain,category,n,accuracy,invalid_rate
+general,general_knowledge,25,0.88,0.0
+general,math,25,0.4,0.0
+general,python,25,0.28,0.0
+general,reading,25,0.88,0.0
+target,abstention,25,0.0,0.0
+target,evidence,25,0.52,0.0
+target,rating_comparison,25,1.0,0.0
+target,sentiment,25,0.88,0.0

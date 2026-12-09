@@ -1,0 +1,1 @@
+test_id,domain,category,question,expected_answer,raw_response_base,prediction_base,correct_base,raw_response_ft_B,prediction_ft_B,correct_ft_B,case_status
